@@ -1,34 +1,9 @@
-cuml.ARIMA(endog, *, order: 'Tuple[int, int, int]' = (1, 1, 1), seasonal_order: 'Tuple[int, int, int, int]' = (0, 0, 0, 0), exog=None, fit_intercept=True, simple_differencing=True, verbose=False, output_type=None) - Implements a batched ARIMA model for in- and out-of-sample
-cuml.ARIMA.aic - ARIMA.aic(self)
-cuml.ARIMA.aicc - ARIMA.aicc(self)
-cuml.ARIMA.bic - ARIMA.bic(self)
-cuml.ARIMA.complexity - ARIMA.complexity(self)
-cuml.ARIMA.fit(self, start_params: 'Optional[Mapping[str, object]]' = None, opt_disp: 'int' = -1, h: 'float' = 1e-08, maxiter: 'int' = 1000, method='ml', truncate: 'int' = 0) -> "'ARIMA'" - ARIMA.fit(self, start_params: Optional[Mapping[str, object]] = None, int opt_disp: int = -1, double h: float = 1e-8, int maxiter: int = 1000, method='ml', int truncate: int = 0) -> 'ARIMA'
-cuml.ARIMA.forecast(self, nsteps: 'int', level=None, exog=None) - ARIMA.forecast(self, int nsteps: int, level=None, exog=None)
-cuml.ARIMA.get_fit_params(self) - ARIMA.get_fit_params(self)
-cuml.ARIMA.get_params(self, deep=True) - ARIMA.get_params(self, deep=True)
-cuml.ARIMA.llf - ARIMA.llf(self)
-cuml.ARIMA.pack(self) -> 'np.ndarray' - ARIMA.pack(self) -> np.ndarray
-cuml.ARIMA.predict(self, start=0, end=None, level=None, exog=None) - ARIMA.predict(self, start=0, end=None, level=None, exog=None)
-cuml.ARIMA.set_fit_params(self, params: 'Mapping[str, object]') - ARIMA.set_fit_params(self, params: Mapping[str, object])
-cuml.ARIMA.set_nvtx_annotations(self)
-cuml.ARIMA.set_params(self, **params) - ARIMA.set_params(self, **params)
-cuml.ARIMA.unpack(self, x: 'Union[list, np.ndarray]') - ARIMA.unpack(self, x: Union[list, np.ndarray])
-cuml.AgglomerativeClustering(n_clusters=2, *, metric='euclidean', connectivity='knn', linkage='single', c=15, verbose=False, output_type=None) - Agglomerative Clustering
+cuml.AgglomerativeClustering(n_clusters=2, *, metric='euclidean', connectivity='knn', linkage='single', c=15, compute_distances=False, verbose=False, output_type=None) - Agglomerative Clustering
 cuml.AgglomerativeClustering.fit(self, X, y=None) -> "'AgglomerativeClustering'" - AgglomerativeClustering.fit(self, X, y=None) -> 'AgglomerativeClustering'
 cuml.AgglomerativeClustering.fit_predict(self, X, y=None) - AgglomerativeClustering.fit_predict(self, X, y=None)
 cuml.AgglomerativeClustering.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.AgglomerativeClustering.set_nvtx_annotations(self)
 cuml.AgglomerativeClustering.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.AutoARIMA(endog, *, simple_differencing=True, verbose=False, output_type=None) - Implements a batched auto-ARIMA model for in- and out-of-sample
-cuml.AutoARIMA.fit(self, h: 'float' = 1e-08, maxiter: 'int' = 1000, method='ml', truncate: 'int' = 0) - AutoARIMA.fit(self, double h: float = 1e-8, int maxiter: int = 1000, method='ml', int truncate: int = 0)
-cuml.AutoARIMA.forecast(self, nsteps: 'int', level=None) - AutoARIMA.forecast(self, int nsteps: int, level=None)
-cuml.AutoARIMA.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.AutoARIMA.predict(self, start=0, end=None, level=None) - AutoARIMA.predict(self, start=0, end=None, level=None)
-cuml.AutoARIMA.search(self, s=None, d=range(0, 3), D=range(0, 2), p=range(1, 4), q=range(1, 4), P=range(0, 3), Q=range(0, 3), fit_intercept='auto', ic='aicc', test='kpss', seasonal_test='seas', h: 'float' = 1e-08, maxiter: 'int' = 1000, method='auto', truncate: 'int' = 0) - AutoARIMA.search(self, s=None, d=range(3), D=range(2), p=range(1, 4), q=range(1, 4), P=range(3), Q=range(3), fit_intercept='auto', ic='aicc', test='kpss', seasonal_test='seas', double h: float = 1e-8, int maxiter: int = 1000, method='auto', int truncate: int = 0)
-cuml.AutoARIMA.set_nvtx_annotations(self)
-cuml.AutoARIMA.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.AutoARIMA.summary(self) - AutoARIMA.summary(self)
 cuml.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
 cuml.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.Base.set_nvtx_annotations(self)
@@ -68,16 +43,6 @@ cuml.EmpiricalCovariance.mahalanobis(self, X) - Compute the squared Mahalanobis 
 cuml.EmpiricalCovariance.score(self, X_test, y=None) -> float - Compute the log-likelihood of X_test under the estimated model.
 cuml.EmpiricalCovariance.set_nvtx_annotations(self)
 cuml.EmpiricalCovariance.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.ExponentialSmoothing(endog, *, seasonal='additive', seasonal_periods=2, start_periods=2, ts_num=1, eps=0.00224, verbose=False, output_type=None) - Implements a HoltWinters time series analysis model which is used in
-cuml.ExponentialSmoothing.fit(self) -> "'ExponentialSmoothing'" - ExponentialSmoothing.fit(self) -> 'ExponentialSmoothing'
-cuml.ExponentialSmoothing.forecast(self, h=1, index=None) - ExponentialSmoothing.forecast(self, h=1, index=None)
-cuml.ExponentialSmoothing.get_level(self, index=None) - ExponentialSmoothing.get_level(self, index=None)
-cuml.ExponentialSmoothing.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.ExponentialSmoothing.get_season(self, index=None) - ExponentialSmoothing.get_season(self, index=None)
-cuml.ExponentialSmoothing.get_trend(self, index=None) - ExponentialSmoothing.get_trend(self, index=None)
-cuml.ExponentialSmoothing.score(self, index=None) - ExponentialSmoothing.score(self, index=None)
-cuml.ExponentialSmoothing.set_nvtx_annotations(self)
-cuml.ExponentialSmoothing.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.GaussianRandomProjection(n_components='auto', *, eps=0.1, random_state=None, output_type=None, verbose=False) - Reduce dimensionality through Gaussian random projection.
 cuml.GaussianRandomProjection.fit(self, X, y=None) - Generate a random projection matrix.
 cuml.GaussianRandomProjection.fit_transform(self, X, y=None) - Fit to data, then transform it.
@@ -102,7 +67,7 @@ cuml.HDBSCAN.single_linkage_tree_ - HDBSCAN.single_linkage_tree_(self)
 cuml.IncrementalPCA(*, n_components=None, whiten=False, copy=True, batch_size=None, verbose=False, output_type=None) - Based on sklearn.decomposition.IncrementalPCA from scikit-learn 0.23.1
 cuml.IncrementalPCA.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.IncrementalPCA.fit(self, X, y=None) -> 'IncrementalPCA' - Fit the model with X, using minibatches of size batch_size.
-cuml.IncrementalPCA.fit_transform(self, X, y=None) - PCA.fit_transform(self, X, y=None)
+cuml.IncrementalPCA.fit_transform(self, X, y=None) - Fit the model with X, using minibatches of size batch_size, and apply
 cuml.IncrementalPCA.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.IncrementalPCA.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.IncrementalPCA.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -211,7 +176,7 @@ cuml.LedoitWolf.mahalanobis(self, X) - Compute the squared Mahalanobis distances
 cuml.LedoitWolf.score(self, X_test, y=None) -> float - Compute the log-likelihood of X_test under the estimated model.
 cuml.LedoitWolf.set_nvtx_annotations(self)
 cuml.LedoitWolf.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
+cuml.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, positive=False, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
 cuml.LinearRegression.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.LinearRegression.fit(self, X, y, sample_weight=None) -> "'LinearRegression'" - LinearRegression.fit(self, X, y, sample_weight=None) -> 'LinearRegression'
 cuml.LinearRegression.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
@@ -239,6 +204,19 @@ cuml.LinearSVR.predict(self, X) - Predicts `y` values for `X`.
 cuml.LinearSVR.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for regression estimators
 cuml.LinearSVR.set_nvtx_annotations(self)
 cuml.LinearSVR.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
+cuml.LocalOutlierFactor(*, n_neighbors=20, algorithm='auto', metric='minkowski', p=2, algo_params=None, metric_params=None, contamination='auto', novelty=False, verbose=False, output_type=None) - Unsupervised outlier detection using the Local Outlier Factor (LOF).
+cuml.LocalOutlierFactor.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
+cuml.LocalOutlierFactor.decision_function(self, X) - Shifted opposite of the Local Outlier Factor of X.
+cuml.LocalOutlierFactor.fit(self, X, y=None) -> 'LocalOutlierFactor' - Fit the local outlier factor detector from the training dataset.
+cuml.LocalOutlierFactor.fit_predict(self, X, y=None) - Fit the model to the training set X and return the labels.
+cuml.LocalOutlierFactor.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
+cuml.LocalOutlierFactor.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
+cuml.LocalOutlierFactor.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False) - NeighborsBase.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False)
+cuml.LocalOutlierFactor.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity') - NeighborsBase.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity')
+cuml.LocalOutlierFactor.predict(self, X) - Predict the labels (1 inlier, -1 outlier) of X according to LOF.
+cuml.LocalOutlierFactor.score_samples(self, X) - Opposite of the Local Outlier Factor of X.
+cuml.LocalOutlierFactor.set_nvtx_annotations(self)
+cuml.LocalOutlierFactor.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.LogisticRegression(*, penalty='l2', tol=0.0001, C=1.0, fit_intercept=True, class_weight=None, max_iter=1000, linesearch_max_iter=50, l1_ratio=None, solver='qn', lbfgs_memory=5, penalty_normalized=True, verbose=False, output_type=None) - Logistic Regression classifier.
 cuml.LogisticRegression.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.LogisticRegression.decision_function(self, X) - Predict confidence scores for samples.
@@ -297,7 +275,7 @@ cuml.QN.predict(self, X) - QN.predict(self, X)
 cuml.QN.score(self, X, y) - QN.score(self, X, y)
 cuml.QN.set_nvtx_annotations(self)
 cuml.QN.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.RandomForestClassifier(*, n_estimators=100, split_criterion='gini', bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, class_weight=None, verbose=False, output_type=None) - Implements a Random Forest classifier model which fits multiple decision
+cuml.RandomForestClassifier(*, n_estimators=100, split_criterion='gini', bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, class_weight=None, verbose=False, output_type=None) - Implements a Random Forest classifier model which fits multiple decision
 cuml.RandomForestClassifier.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.RandomForestClassifier.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.RandomForestClassifier.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -310,7 +288,7 @@ cuml.RandomForestClassifier.predict_proba(self, X, *, layout='depth_first', defa
 cuml.RandomForestClassifier.score(self, X, y, sample_weight=None, *, threshold=0.5, layout='depth_first', default_chunk_size=None, align_bytes=None) - Calculates the accuracy score of the model on test data.
 cuml.RandomForestClassifier.set_nvtx_annotations(self)
 cuml.RandomForestClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.RandomForestRegressor(*, n_estimators=100, split_criterion='mse', bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features=1.0, n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - Implements a Random Forest regressor model which fits multiple decision
+cuml.RandomForestRegressor(*, n_estimators=100, split_criterion='mse', bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features=1.0, n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - Implements a Random Forest regressor model which fits multiple decision
 cuml.RandomForestRegressor.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.RandomForestRegressor.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.RandomForestRegressor.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -460,7 +438,7 @@ cuml.accel.runners.run_interpreter(profile: bool = False) -> None - Start an int
 cuml.accel.runners.run_module(module: str, profile: bool = False) -> None - Run a module the same as ``python -m module``.
 cuml.accel.runners.run_path(path: str, profile: bool = False, line_profile: bool = False) -> None - Run a script at a given path the same as ``python script``.
 cuml.accel.runners.run_source(source: str, filename: str = '<stdin>', profile: bool = False, line_profile: bool = False) -> None - Run the given source, handling errors and exit the same as ``python -c source``.
-cuml.cluster.AgglomerativeClustering(n_clusters=2, *, metric='euclidean', connectivity='knn', linkage='single', c=15, verbose=False, output_type=None) - Agglomerative Clustering
+cuml.cluster.AgglomerativeClustering(n_clusters=2, *, metric='euclidean', connectivity='knn', linkage='single', c=15, compute_distances=False, verbose=False, output_type=None) - Agglomerative Clustering
 cuml.cluster.AgglomerativeClustering.fit(self, X, y=None) -> "'AgglomerativeClustering'" - AgglomerativeClustering.fit(self, X, y=None) -> 'AgglomerativeClustering'
 cuml.cluster.AgglomerativeClustering.fit_predict(self, X, y=None) - AgglomerativeClustering.fit_predict(self, X, y=None)
 cuml.cluster.AgglomerativeClustering.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -508,7 +486,7 @@ cuml.cluster.SpectralClustering.from_sklearn(model) - Create a cuml estimator fr
 cuml.cluster.SpectralClustering.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.cluster.SpectralClustering.set_nvtx_annotations(self)
 cuml.cluster.SpectralClustering.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.cluster.agglomerative.AgglomerativeClustering(n_clusters=2, *, metric='euclidean', connectivity='knn', linkage='single', c=15, verbose=False, output_type=None) - Agglomerative Clustering
+cuml.cluster.agglomerative.AgglomerativeClustering(n_clusters=2, *, metric='euclidean', connectivity='knn', linkage='single', c=15, compute_distances=False, verbose=False, output_type=None) - Agglomerative Clustering
 cuml.cluster.agglomerative.AgglomerativeClustering.fit(self, X, y=None) -> "'AgglomerativeClustering'" - AgglomerativeClustering.fit(self, X, y=None) -> 'AgglomerativeClustering'
 cuml.cluster.agglomerative.AgglomerativeClustering.fit_predict(self, X, y=None) - AgglomerativeClustering.fit_predict(self, X, y=None)
 cuml.cluster.agglomerative.AgglomerativeClustering.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -522,7 +500,7 @@ cuml.cluster.agglomerative.CMajorInputTagMixin() - Mixin class for estimators th
 cuml.cluster.agglomerative.ClusterMixin() - Mixin class for clustering estimators in cuML.
 cuml.cluster.agglomerative.ReflectedAttr() - A descriptor for enabling `output_type` reflection on an attribute.
 cuml.cluster.agglomerative.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
-cuml.cluster.agglomerative.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.cluster.agglomerative.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.cluster.agglomerative.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.cluster.agglomerative.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.cluster.agglomerative.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -549,7 +527,7 @@ cuml.cluster.dbscan.ReflectedAttr.Cache(value) - A cache for conversions of valu
 cuml.cluster.dbscan.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.cluster.dbscan.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.cluster.dbscan.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.cluster.dbscan.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.cluster.dbscan.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.cluster.dbscan.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.cluster.dbscan.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.cluster.dbscan.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -614,7 +592,7 @@ cuml.cluster.hdbscan.hdbscan.UnsupportedOnGPU.add_note(...) - Exception.add_note
 cuml.cluster.hdbscan.hdbscan.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
 cuml.cluster.hdbscan.hdbscan.all_points_membership_vectors(clusterer, batch_size=4096) - all_points_membership_vectors(clusterer, int batch_size=4096)
 cuml.cluster.hdbscan.hdbscan.approximate_predict(clusterer, points_to_predict) - approximate_predict(clusterer, points_to_predict)
-cuml.cluster.hdbscan.hdbscan.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.cluster.hdbscan.hdbscan.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.cluster.hdbscan.hdbscan.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.cluster.hdbscan.hdbscan.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.cluster.hdbscan.hdbscan.hdbscan_at_least(min_version) - hdbscan_at_least(min_version)
@@ -650,7 +628,7 @@ cuml.cluster.kmeans.UnsupportedOnGPU(...) - An exception raised when a conversio
 cuml.cluster.kmeans.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.cluster.kmeans.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
 cuml.cluster.kmeans.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.cluster.kmeans.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.cluster.kmeans.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.cluster.kmeans.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.cluster.kmeans.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.cluster.kmeans.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
@@ -705,7 +683,7 @@ cuml.cluster.spectral_clustering.SpectralClustering.set_params(self, **params) -
 cuml.cluster.spectral_clustering.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.cluster.spectral_clustering.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.cluster.spectral_clustering.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.cluster.spectral_clustering.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.cluster.spectral_clustering.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.cluster.spectral_clustering.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.cluster.spectral_clustering.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.cluster.spectral_clustering.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -713,7 +691,6 @@ cuml.cluster.spectral_clustering.spectral_clustering(X, *, n_clusters=8, random_
 cuml.compose.ColumnTransformer(*args, **kwargs) - Applies transformers to columns of an array or dataframe.
 cuml.compose.ColumnTransformer.fit(self, X, y=None) -> 'ColumnTransformer' - Fit all transformers using X.
 cuml.compose.ColumnTransformer.fit_transform(self, X, y=None) - Fit all transformers, transform the data and concatenate results.
-cuml.compose.ColumnTransformer.get_feature_names(self, input_features=None) - Return feature names for output features.
 cuml.compose.ColumnTransformer.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.compose.ColumnTransformer.get_params(self, deep=True) - Get parameters for this estimator.
 cuml.compose.ColumnTransformer.named_transformers_ - Access the fitted transformer by name.
@@ -764,7 +741,7 @@ cuml.covariance.empirical_covariance.InteropMixin.as_sklearn(self) - Convert thi
 cuml.covariance.empirical_covariance.InteropMixin.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.covariance.empirical_covariance.ReflectedAttr() - A descriptor for enabling `output_type` reflection on an attribute.
 cuml.covariance.empirical_covariance.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
-cuml.covariance.empirical_covariance.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.covariance.empirical_covariance.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.covariance.empirical_covariance.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.covariance.ledoit_wolf.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
 cuml.covariance.ledoit_wolf.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -786,16 +763,11 @@ cuml.covariance.ledoit_wolf.LedoitWolf.set_nvtx_annotations(self)
 cuml.covariance.ledoit_wolf.LedoitWolf.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.covariance.ledoit_wolf.ReflectedAttr() - A descriptor for enabling `output_type` reflection on an attribute.
 cuml.covariance.ledoit_wolf.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
-cuml.covariance.ledoit_wolf.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.covariance.ledoit_wolf.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.covariance.ledoit_wolf.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
-cuml.datasets.arima.deprecated_tsa_api(api_name)
-cuml.datasets.arima.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
-cuml.datasets.arima.make_arima(batch_size=1000, n_obs=100, order=(1, 1, 1), seasonal_order=(0, 0, 0, 0), intercept=False, random_state=None, dtype='float64') - make_arima(batch_size=1000, n_obs=100, order=(1, 1, 1), seasonal_order=(0, 0, 0, 0), intercept=False, random_state=None, dtype='float64')
-cuml.datasets.arima.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.datasets.blobs.make_blobs(n_samples=100, n_features=2, centers=None, cluster_std=1.0, center_box=(-10.0, 10.0), shuffle=True, random_state=None, return_centers=False, order='F', dtype='float32') - Generate isotropic Gaussian blobs for clustering.
 cuml.datasets.classification.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.datasets.classification.make_classification(n_samples=100, n_features=20, n_informative=2, n_redundant=2, n_repeated=0, n_classes=2, n_clusters_per_class=2, weights=None, flip_y=0.01, class_sep=1.0, hypercube=True, shift=0.0, scale=1.0, shuffle=True, random_state=None, order='F', dtype='float32', _centroids=None, _informative_covariance=None, _redundant_covariance=None, _repeated_indices=None) - Generate a random n-class classification problem.
-cuml.datasets.make_arima(batch_size=1000, n_obs=100, order=(1, 1, 1), seasonal_order=(0, 0, 0, 0), intercept=False, random_state=None, dtype='float64') - make_arima(batch_size=1000, n_obs=100, order=(1, 1, 1), seasonal_order=(0, 0, 0, 0), intercept=False, random_state=None, dtype='float64')
 cuml.datasets.make_blobs(n_samples=100, n_features=2, centers=None, cluster_std=1.0, center_box=(-10.0, 10.0), shuffle=True, random_state=None, return_centers=False, order='F', dtype='float32') - Generate isotropic Gaussian blobs for clustering.
 cuml.datasets.make_classification(n_samples=100, n_features=20, n_informative=2, n_redundant=2, n_repeated=0, n_classes=2, n_clusters_per_class=2, weights=None, flip_y=0.01, class_sep=1.0, hypercube=True, shift=0.0, scale=1.0, shuffle=True, random_state=None, order='F', dtype='float32', _centroids=None, _informative_covariance=None, _redundant_covariance=None, _repeated_indices=None) - Generate a random n-class classification problem.
 cuml.datasets.make_regression(n_samples=100, n_features=2, n_informative=2, n_targets=1, bias=0.0, effective_rank=None, tail_strength=0.5, noise=0.0, shuffle=True, coef=False, random_state=None, dtype='float32') - make_regression(n_samples=100, n_features=2, n_informative=2, n_targets=1, bias=0.0, effective_rank=None, tail_strength=0.5, noise=0.0, shuffle=True, coef=False, random_state=None, dtype='float32')
@@ -805,7 +777,7 @@ cuml.datasets.regression.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Elli
 cuml.decomposition.IncrementalPCA(*, n_components=None, whiten=False, copy=True, batch_size=None, verbose=False, output_type=None) - Based on sklearn.decomposition.IncrementalPCA from scikit-learn 0.23.1
 cuml.decomposition.IncrementalPCA.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.decomposition.IncrementalPCA.fit(self, X, y=None) -> 'IncrementalPCA' - Fit the model with X, using minibatches of size batch_size.
-cuml.decomposition.IncrementalPCA.fit_transform(self, X, y=None) - PCA.fit_transform(self, X, y=None)
+cuml.decomposition.IncrementalPCA.fit_transform(self, X, y=None) - Fit the model with X, using minibatches of size batch_size, and apply
 cuml.decomposition.IncrementalPCA.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.decomposition.IncrementalPCA.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.decomposition.IncrementalPCA.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -838,7 +810,7 @@ cuml.decomposition.TruncatedSVD.set_params(self, **params) - Accepts a dict of p
 cuml.decomposition.TruncatedSVD.transform(self, X) - TruncatedSVD.transform(self, X)
 cuml.decomposition.base_mg.BaseDecompositionMG(*, handle, **kwargs)
 cuml.decomposition.base_mg.BaseDecompositionMG.fit(self, X, total_rows, n_cols, parts_rank_size, rank, _transform=False) - Fit function for PCA/TSVD MG.
-cuml.decomposition.base_mg.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.decomposition.base_mg.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.decomposition.base_mg.convert_arrays(obj, output_type='cupy', index=None, one_col_2d_as_series=True) - Convert arrays in `obj` to the specified `output_type`.
 cuml.decomposition.base_mg.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.decomposition.incremental_pca.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
@@ -848,7 +820,7 @@ cuml.decomposition.incremental_pca.Base.set_params(self, **params) - Accepts a d
 cuml.decomposition.incremental_pca.IncrementalPCA(*, n_components=None, whiten=False, copy=True, batch_size=None, verbose=False, output_type=None) - Based on sklearn.decomposition.IncrementalPCA from scikit-learn 0.23.1
 cuml.decomposition.incremental_pca.IncrementalPCA.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.decomposition.incremental_pca.IncrementalPCA.fit(self, X, y=None) -> 'IncrementalPCA' - Fit the model with X, using minibatches of size batch_size.
-cuml.decomposition.incremental_pca.IncrementalPCA.fit_transform(self, X, y=None) - PCA.fit_transform(self, X, y=None)
+cuml.decomposition.incremental_pca.IncrementalPCA.fit_transform(self, X, y=None) - Fit the model with X, using minibatches of size batch_size, and apply
 cuml.decomposition.incremental_pca.IncrementalPCA.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.decomposition.incremental_pca.IncrementalPCA.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.decomposition.incremental_pca.IncrementalPCA.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -875,7 +847,7 @@ cuml.decomposition.incremental_pca.ReflectedAttr() - A descriptor for enabling `
 cuml.decomposition.incremental_pca.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
 cuml.decomposition.incremental_pca.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
 cuml.decomposition.incremental_pca.check_features(estimator, X, reset=False) -> None - Check or set ``n_features_in_`` and ``feature_names_in_``.
-cuml.decomposition.incremental_pca.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.decomposition.incremental_pca.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.decomposition.incremental_pca.is_sparse(X) - Returns whether X is sparse matrix.
 cuml.decomposition.incremental_pca.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.decomposition.pca.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
@@ -904,7 +876,7 @@ cuml.decomposition.pca.UnsupportedOnGPU(...) - An exception raised when a conver
 cuml.decomposition.pca.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.decomposition.pca.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
 cuml.decomposition.pca.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.decomposition.pca.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.decomposition.pca.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.decomposition.pca.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.decomposition.pca.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.decomposition.pca.is_sparse(X) - Returns whether X is sparse matrix.
@@ -957,7 +929,7 @@ cuml.decomposition.tsvd.TruncatedSVD.set_nvtx_annotations(self)
 cuml.decomposition.tsvd.TruncatedSVD.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.decomposition.tsvd.TruncatedSVD.transform(self, X) - TruncatedSVD.transform(self, X)
 cuml.decomposition.tsvd.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.decomposition.tsvd.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.decomposition.tsvd.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.decomposition.tsvd.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.decomposition.tsvd.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.decomposition.tsvd.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -999,7 +971,7 @@ cuml.ensemble.IsolationForest.predict(self, X) - IsolationForest.predict(self, X
 cuml.ensemble.IsolationForest.score_samples(self, X) - IsolationForest.score_samples(self, X)
 cuml.ensemble.IsolationForest.set_nvtx_annotations(self)
 cuml.ensemble.IsolationForest.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.ensemble.RandomForestClassifier(*, n_estimators=100, split_criterion='gini', bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, class_weight=None, verbose=False, output_type=None) - Implements a Random Forest classifier model which fits multiple decision
+cuml.ensemble.RandomForestClassifier(*, n_estimators=100, split_criterion='gini', bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, class_weight=None, verbose=False, output_type=None) - Implements a Random Forest classifier model which fits multiple decision
 cuml.ensemble.RandomForestClassifier.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.ensemble.RandomForestClassifier.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.ensemble.RandomForestClassifier.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -1012,7 +984,7 @@ cuml.ensemble.RandomForestClassifier.predict_proba(self, X, *, layout='depth_fir
 cuml.ensemble.RandomForestClassifier.score(self, X, y, sample_weight=None, *, threshold=0.5, layout='depth_first', default_chunk_size=None, align_bytes=None) - Calculates the accuracy score of the model on test data.
 cuml.ensemble.RandomForestClassifier.set_nvtx_annotations(self)
 cuml.ensemble.RandomForestClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.ensemble.RandomForestRegressor(*, n_estimators=100, split_criterion='mse', bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features=1.0, n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - Implements a Random Forest regressor model which fits multiple decision
+cuml.ensemble.RandomForestRegressor(*, n_estimators=100, split_criterion='mse', bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features=1.0, n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - Implements a Random Forest regressor model which fits multiple decision
 cuml.ensemble.RandomForestRegressor.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.ensemble.RandomForestRegressor.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.ensemble.RandomForestRegressor.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -1047,7 +1019,7 @@ cuml.ensemble.isolation_forest.IsolationForest.set_params(self, **params) - Acce
 cuml.ensemble.isolation_forest.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.ensemble.isolation_forest.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.ensemble.isolation_forest.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.ensemble.isolation_forest.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.ensemble.isolation_forest.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.ensemble.isolation_forest.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.ensemble.isolation_forest.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.ensemble.isolation_forest.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -1056,7 +1028,7 @@ cuml.ensemble.randomforest_common.Base(*, verbose=False, output_type=None) - Bas
 cuml.ensemble.randomforest_common.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.ensemble.randomforest_common.Base.set_nvtx_annotations(self)
 cuml.ensemble.randomforest_common.Base.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.ensemble.randomforest_common.BaseRandomForestModel(*, split_criterion, n_estimators=100, bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - A mixin for enabling conversion of a cuml estimator to/from its
+cuml.ensemble.randomforest_common.BaseRandomForestModel(*, split_criterion, n_estimators=100, bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - A mixin for enabling conversion of a cuml estimator to/from its
 cuml.ensemble.randomforest_common.BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.ensemble.randomforest_common.BaseRandomForestModel.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.ensemble.randomforest_common.BaseRandomForestModel.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -1079,7 +1051,7 @@ cuml.ensemble.randomforest_common.compute_max_features(max_features: "Literal['s
 cuml.ensemble.randomforest_common.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.ensemble.randomforest_common.r2_score(y_true, y_pred, *, sample_weight=None, multioutput='uniform_average', force_finite=True) - :math:`R^2` (coefficient of determination) regression score function.
 cuml.ensemble.randomforest_common.safe_treelite_call(res: 'int', err_msg: 'str') -> 'None' - safe_treelite_call(int res: int, str err_msg: str) -> None
-cuml.ensemble.randomforestclassifier.BaseRandomForestModel(*, split_criterion, n_estimators=100, bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - A mixin for enabling conversion of a cuml estimator to/from its
+cuml.ensemble.randomforestclassifier.BaseRandomForestModel(*, split_criterion, n_estimators=100, bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - A mixin for enabling conversion of a cuml estimator to/from its
 cuml.ensemble.randomforestclassifier.BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.ensemble.randomforestclassifier.BaseRandomForestModel.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.ensemble.randomforestclassifier.BaseRandomForestModel.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -1091,7 +1063,7 @@ cuml.ensemble.randomforestclassifier.ClassLabels(indices, classes) - An output t
 cuml.ensemble.randomforestclassifier.ClassLabels.to_output(self, output_type=None, index=None) - Convert this instance to a specific `output_type`.
 cuml.ensemble.randomforestclassifier.ClassifierMixin() - Mixin class for classifier estimators in cuML
 cuml.ensemble.randomforestclassifier.ClassifierMixin.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
-cuml.ensemble.randomforestclassifier.RandomForestClassifier(*, n_estimators=100, split_criterion='gini', bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, class_weight=None, verbose=False, output_type=None) - Implements a Random Forest classifier model which fits multiple decision
+cuml.ensemble.randomforestclassifier.RandomForestClassifier(*, n_estimators=100, split_criterion='gini', bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, class_weight=None, verbose=False, output_type=None) - Implements a Random Forest classifier model which fits multiple decision
 cuml.ensemble.randomforestclassifier.RandomForestClassifier.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.ensemble.randomforestclassifier.RandomForestClassifier.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.ensemble.randomforestclassifier.RandomForestClassifier.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -1109,12 +1081,12 @@ cuml.ensemble.randomforestclassifier.ReflectedAttr.Cache(value) - A cache for co
 cuml.ensemble.randomforestclassifier.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.ensemble.randomforestclassifier.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.ensemble.randomforestclassifier.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.ensemble.randomforestclassifier.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.ensemble.randomforestclassifier.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.ensemble.randomforestclassifier.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.ensemble.randomforestclassifier.insert_into_docstring(parameters=False, return_values=False) - Decorator to insert a single entry into an existing docstring. Use
 cuml.ensemble.randomforestclassifier.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.ensemble.randomforestclassifier.process_class_weight(classes, y_ind, class_weight, sample_weight=None, dtype=None, balanced_with_sample_weight=True) - Processes the `class_weight` argument to classifiers.
-cuml.ensemble.randomforestregressor.BaseRandomForestModel(*, split_criterion, n_estimators=100, bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - A mixin for enabling conversion of a cuml estimator to/from its
+cuml.ensemble.randomforestregressor.BaseRandomForestModel(*, split_criterion, n_estimators=100, bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features='sqrt', n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - A mixin for enabling conversion of a cuml estimator to/from its
 cuml.ensemble.randomforestregressor.BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.ensemble.randomforestregressor.BaseRandomForestModel.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.ensemble.randomforestregressor.BaseRandomForestModel.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -1122,7 +1094,7 @@ cuml.ensemble.randomforestregressor.BaseRandomForestModel.from_sklearn(model) - 
 cuml.ensemble.randomforestregressor.BaseRandomForestModel.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.ensemble.randomforestregressor.BaseRandomForestModel.set_nvtx_annotations(self)
 cuml.ensemble.randomforestregressor.BaseRandomForestModel.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.ensemble.randomforestregressor.RandomForestRegressor(*, n_estimators=100, split_criterion='mse', bootstrap=True, max_samples=1.0, max_depth=None, max_leaves=-1, max_features=1.0, n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - Implements a Random Forest regressor model which fits multiple decision
+cuml.ensemble.randomforestregressor.RandomForestRegressor(*, n_estimators=100, split_criterion='mse', bootstrap=True, max_samples=1.0, max_depth=None, max_leaf_nodes=None, max_leaves=-1, max_features=1.0, n_bins=128, min_samples_leaf=1, min_samples_split=2, min_impurity_decrease=0.0, max_batch_size=4096, random_state=None, n_streams=4, oob_score=False, verbose=False, output_type=None) - Implements a Random Forest regressor model which fits multiple decision
 cuml.ensemble.randomforestregressor.RandomForestRegressor.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None) - BaseRandomForestModel.as_nvforest(self, layout='depth_first', default_chunk_size=None, align_bytes=None)
 cuml.ensemble.randomforestregressor.RandomForestRegressor.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.ensemble.randomforestregressor.RandomForestRegressor.as_treelite(self) - BaseRandomForestModel.as_treelite(self)
@@ -1137,7 +1109,7 @@ cuml.ensemble.randomforestregressor.ReflectedAttr() - A descriptor for enabling 
 cuml.ensemble.randomforestregressor.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
 cuml.ensemble.randomforestregressor.RegressorMixin() - Mixin class for regression estimators in cuML
 cuml.ensemble.randomforestregressor.RegressorMixin.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for regression estimators
-cuml.ensemble.randomforestregressor.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.ensemble.randomforestregressor.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.ensemble.randomforestregressor.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.ensemble.randomforestregressor.insert_into_docstring(parameters=False, return_values=False) - Decorator to insert a single entry into an existing docstring. Use
 cuml.ensemble.randomforestregressor.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -1178,7 +1150,7 @@ cuml.explainer.kernel_shap.Lasso.score(self, X, y, sample_weight=None, **kwargs)
 cuml.explainer.kernel_shap.Lasso.set_nvtx_annotations(self)
 cuml.explainer.kernel_shap.Lasso.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.explainer.kernel_shap.Lasso.sparse_coef_ - Sparse representation of the fitted `coef_`.
-cuml.explainer.kernel_shap.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
+cuml.explainer.kernel_shap.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, positive=False, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
 cuml.explainer.kernel_shap.LinearRegression.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.explainer.kernel_shap.LinearRegression.fit(self, X, y, sample_weight=None) -> "'LinearRegression'" - LinearRegression.fit(self, X, y, sample_weight=None) -> 'LinearRegression'
 cuml.explainer.kernel_shap.LinearRegression.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
@@ -1236,7 +1208,6 @@ cuml.explainer.tree_shap.safe_treelite_call(res: 'int', err_msg: 'str') -> 'None
 cuml.feature_extraction.text.CountVectorizer(*, lowercase=True, preprocessor=None, tokenizer=None, delimiter=None, stop_words=None, ngram_range=(1, 1), analyzer='word', max_df=1.0, min_df=1, max_features=None, vocabulary=None, binary=False, dtype=<class 'numpy.float32'>, verbose=False, output_type=None) - Convert a collection of text documents to a matrix of token counts.
 cuml.feature_extraction.text.CountVectorizer.fit(self, X, y=None) - Fit the vectorizer.
 cuml.feature_extraction.text.CountVectorizer.fit_transform(self, X, y=None) - Fit the vectorizer and return a document-term matrix.
-cuml.feature_extraction.text.CountVectorizer.get_feature_names(self, input_features=None) - Return feature names for output features.
 cuml.feature_extraction.text.CountVectorizer.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.feature_extraction.text.CountVectorizer.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.feature_extraction.text.CountVectorizer.inverse_transform(self, X) - Return terms per document with nonzero entries in X.
@@ -1262,7 +1233,6 @@ cuml.feature_extraction.text.TfidfTransformer.transform(self, X, copy=True) - Tr
 cuml.feature_extraction.text.TfidfVectorizer(*, lowercase=True, preprocessor=None, tokenizer=None, delimiter=None, stop_words=None, ngram_range=(1, 1), analyzer='word', max_df=1.0, min_df=1, max_features=None, vocabulary=None, binary=False, dtype=<class 'numpy.float32'>, norm='l2', use_idf=True, smooth_idf=True, sublinear_tf=False, verbose=False, output_type=None) - Convert a collection of raw documents to a matrix of TF-IDF features.
 cuml.feature_extraction.text.TfidfVectorizer.fit(self, X, y=None) - Fit the vectorizer.
 cuml.feature_extraction.text.TfidfVectorizer.fit_transform(self, X, y=None) - Fit the vectorizer and return a document-term matrix.
-cuml.feature_extraction.text.TfidfVectorizer.get_feature_names(self, input_features=None) - Return feature names for output features.
 cuml.feature_extraction.text.TfidfVectorizer.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.feature_extraction.text.TfidfVectorizer.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.feature_extraction.text.TfidfVectorizer.idf_
@@ -1309,11 +1279,11 @@ cuml.kernel_ridge.kernel_ridge.UnsupportedOnGPU(...) - An exception raised when 
 cuml.kernel_ridge.kernel_ridge.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.kernel_ridge.kernel_ridge.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
 cuml.kernel_ridge.kernel_ridge.check_consistent_length(*arrays) -> None - Check whether all inputs have the same number of samples.
-cuml.kernel_ridge.kernel_ridge.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
-cuml.kernel_ridge.kernel_ridge.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False) - Validate and coerce ``sample_weight`` to a supported type.
+cuml.kernel_ridge.kernel_ridge.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.kernel_ridge.kernel_ridge.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False, allow_all_zero=False) - Validate and coerce ``sample_weight`` to a supported type.
 cuml.kernel_ridge.kernel_ridge.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.kernel_ridge.kernel_ridge.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
-cuml.kernel_ridge.kernel_ridge.pairwise_kernels(X, Y=None, metric='linear', *, filter_params=False, **kwds) - Compute the kernel between arrays X and optional array Y.
+cuml.kernel_ridge.kernel_ridge.pairwise_kernels(X, Y=None, metric='linear', *, filter_params=False, **kwds) - Compute the kernel between array X and optional array Y.
 cuml.linear_model.ElasticNet(alpha=1.0, *, l1_ratio=0.5, fit_intercept=True, max_iter=1000, tol=0.001, solver='auto', selection='cyclic', output_type=None, verbose=False) - Linear regression with combined L1 and L2 priors as regularizer.
 cuml.linear_model.ElasticNet.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.linear_model.ElasticNet.fit(self, X, y, sample_weight=None) -> 'ElasticNet' - Fit the model with X and y.
@@ -1341,7 +1311,7 @@ cuml.linear_model.Lasso.score(self, X, y, sample_weight=None, **kwargs) - Scorin
 cuml.linear_model.Lasso.set_nvtx_annotations(self)
 cuml.linear_model.Lasso.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.linear_model.Lasso.sparse_coef_ - Sparse representation of the fitted `coef_`.
-cuml.linear_model.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
+cuml.linear_model.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, positive=False, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
 cuml.linear_model.LinearRegression.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.linear_model.LinearRegression.fit(self, X, y, sample_weight=None) -> "'LinearRegression'" - LinearRegression.fit(self, X, y, sample_weight=None) -> 'LinearRegression'
 cuml.linear_model.LinearRegression.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
@@ -1391,14 +1361,15 @@ cuml.linear_model.base.LinearClassifierMixin.decision_function(self, X) - Predic
 cuml.linear_model.base.LinearPredictMixin()
 cuml.linear_model.base.LinearPredictMixin.predict(self, X) - Predicts `y` values for `X`.
 cuml.linear_model.base.center_and_scale(X, y, sample_weight=None, fit_intercept=True, may_mutate_X=False, may_mutate_y=False) - Common preprocessing for X and y for fitting a linear model.
-cuml.linear_model.base.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.linear_model.base.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.linear_model.base.cuda_ptr(X) - Returns a pointer to a backing device array, or None if not a device array
-cuml.linear_model.base.fit_least_squares(X, y, sample_weight=None, *, fit_intercept=True, alpha=0.0, solver='svd', tol=1e-06, max_iter=None, may_mutate_X=False, may_mutate_y=False) - Fit a (possibly regularized) least-squares problem.
+cuml.linear_model.base.fit_least_squares(X, y, sample_weight=None, *, fit_intercept=True, alpha=0.0, solver='svd', tol=1e-06, max_iter=None, may_mutate_X=False, may_mutate_y=False, cholesky_warn_if_singular=True) - Fit a (possibly regularized) least-squares problem.
 cuml.linear_model.base.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.linear_model.base.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
+cuml.linear_model.base.sparse_gram(X, transpose=False, tri=False) - Computes `X.T.dot(X)` or `X.dot(X.T)` for sparse matrices.
 cuml.linear_model.base_mg.MGFitMixin(*, handle, **kwargs)
 cuml.linear_model.base_mg.MGFitMixin.fit(self, input_data, n_rows, n_cols, parts_rank_size, rank) - Fit function for MNMG linear regression classes
-cuml.linear_model.base_mg.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.linear_model.base_mg.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.linear_model.base_mg.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.linear_model.elastic_net.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
 cuml.linear_model.elastic_net.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -1449,7 +1420,7 @@ cuml.linear_model.lars.ReflectedAttr.Cache(value) - A cache for conversions of v
 cuml.linear_model.lars.RegressorMixin() - Mixin class for regression estimators in cuML
 cuml.linear_model.lars.RegressorMixin.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for regression estimators
 cuml.linear_model.lars.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.linear_model.lars.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.linear_model.lars.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.linear_model.lars.cuda_ptr(X) - Returns a pointer to a backing device array, or None if not a device array
 cuml.linear_model.lars.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.linear_model.lars.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
@@ -1492,7 +1463,7 @@ cuml.linear_model.linear_regression.InteropMixin.as_sklearn(self) - Convert this
 cuml.linear_model.linear_regression.InteropMixin.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.linear_model.linear_regression.LinearPredictMixin()
 cuml.linear_model.linear_regression.LinearPredictMixin.predict(self, X) - Predicts `y` values for `X`.
-cuml.linear_model.linear_regression.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
+cuml.linear_model.linear_regression.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, positive=False, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
 cuml.linear_model.linear_regression.LinearRegression.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.linear_model.linear_regression.LinearRegression.fit(self, X, y, sample_weight=None) -> "'LinearRegression'" - LinearRegression.fit(self, X, y, sample_weight=None) -> 'LinearRegression'
 cuml.linear_model.linear_regression.LinearRegression.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
@@ -1506,14 +1477,12 @@ cuml.linear_model.linear_regression.ReflectedAttr.Cache(value) - A cache for con
 cuml.linear_model.linear_regression.RegressorMixin() - Mixin class for regression estimators in cuML
 cuml.linear_model.linear_regression.RegressorMixin.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for regression estimators
 cuml.linear_model.linear_regression.SparseInputTagMixin() - Mixin class for estimators that can take (GPU and host) sparse inputs.
-cuml.linear_model.linear_regression.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
-cuml.linear_model.linear_regression.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
-cuml.linear_model.linear_regression.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.linear_model.linear_regression.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.linear_model.linear_regression.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.linear_model.linear_regression.cuda_ptr(X) - Returns a pointer to a backing device array, or None if not a device array
-cuml.linear_model.linear_regression.fit_least_squares(X, y, sample_weight=None, *, fit_intercept=True, alpha=0.0, solver='svd', tol=1e-06, max_iter=None, may_mutate_X=False, may_mutate_y=False) - Fit a (possibly regularized) least-squares problem.
+cuml.linear_model.linear_regression.fit_least_squares(X, y, sample_weight=None, *, fit_intercept=True, alpha=0.0, solver='svd', tol=1e-06, max_iter=None, may_mutate_X=False, may_mutate_y=False, cholesky_warn_if_singular=True) - Fit a (possibly regularized) least-squares problem.
 cuml.linear_model.linear_regression.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.linear_model.linear_regression.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
+cuml.linear_model.linear_regression.is_sparse(X) - Returns whether X is sparse matrix.
 cuml.linear_model.linear_regression.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.linear_model.linear_regression_mg.Algo(*values) - The libcuml solver algorithm
 cuml.linear_model.linear_regression_mg.Algo.as_integer_ratio(self, /) - Return a pair of integers, whose ratio is equal to the original int.
@@ -1523,7 +1492,7 @@ cuml.linear_model.linear_regression_mg.Algo.conjugate(...) - Returns self, the c
 cuml.linear_model.linear_regression_mg.Algo.from_bytes(bytes, byteorder='big', *, signed=False) - Return the integer represented by the given array of bytes.
 cuml.linear_model.linear_regression_mg.Algo.is_integer(self, /) - Returns True. Exists for duck type compatibility with float.is_integer.
 cuml.linear_model.linear_regression_mg.Algo.to_bytes(self, /, length=1, byteorder='big', *, signed=False) - Return an array of bytes representing an integer.
-cuml.linear_model.linear_regression_mg.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
+cuml.linear_model.linear_regression_mg.LinearRegression(*, algorithm='auto', fit_intercept=True, copy_X=True, positive=False, verbose=False, output_type=None) - Ordinary least squares Linear Regression.
 cuml.linear_model.linear_regression_mg.LinearRegression.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.linear_model.linear_regression_mg.LinearRegression.fit(self, X, y, sample_weight=None) -> "'LinearRegression'" - LinearRegression.fit(self, X, y, sample_weight=None) -> 'LinearRegression'
 cuml.linear_model.linear_regression_mg.LinearRegression.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
@@ -1601,7 +1570,7 @@ cuml.linear_model.logistic_regression_mg.LogisticRegressionMG.predict_proba(self
 cuml.linear_model.logistic_regression_mg.LogisticRegressionMG.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
 cuml.linear_model.logistic_regression_mg.LogisticRegressionMG.set_nvtx_annotations(self)
 cuml.linear_model.logistic_regression_mg.LogisticRegressionMG.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.linear_model.logistic_regression_mg.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.linear_model.logistic_regression_mg.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.linear_model.logistic_regression_mg.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.linear_model.mbsgd_classifier.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
 cuml.linear_model.mbsgd_classifier.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
@@ -1675,9 +1644,9 @@ cuml.linear_model.ridge.SparseInputTagMixin() - Mixin class for estimators that 
 cuml.linear_model.ridge.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.linear_model.ridge.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.linear_model.ridge.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.linear_model.ridge.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.linear_model.ridge.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.linear_model.ridge.cuda_ptr(X) - Returns a pointer to a backing device array, or None if not a device array
-cuml.linear_model.ridge.fit_least_squares(X, y, sample_weight=None, *, fit_intercept=True, alpha=0.0, solver='svd', tol=1e-06, max_iter=None, may_mutate_X=False, may_mutate_y=False) - Fit a (possibly regularized) least-squares problem.
+cuml.linear_model.ridge.fit_least_squares(X, y, sample_weight=None, *, fit_intercept=True, alpha=0.0, solver='svd', tol=1e-06, max_iter=None, may_mutate_X=False, may_mutate_y=False, cholesky_warn_if_singular=True) - Fit a (possibly regularized) least-squares problem.
 cuml.linear_model.ridge.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.linear_model.ridge.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.linear_model.ridge.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -1701,7 +1670,6 @@ cuml.linear_model.ridge_mg.RidgeMG.predict(self, X) - Predicts `y` values for `X
 cuml.linear_model.ridge_mg.RidgeMG.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for regression estimators
 cuml.linear_model.ridge_mg.RidgeMG.set_nvtx_annotations(self)
 cuml.linear_model.ridge_mg.RidgeMG.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.make_arima(batch_size=1000, n_obs=100, order=(1, 1, 1), seasonal_order=(0, 0, 0, 0), intercept=False, random_state=None, dtype='float64') - make_arima(batch_size=1000, n_obs=100, order=(1, 1, 1), seasonal_order=(0, 0, 0, 0), intercept=False, random_state=None, dtype='float64')
 cuml.make_blobs(n_samples=100, n_features=2, centers=None, cluster_std=1.0, center_box=(-10.0, 10.0), shuffle=True, random_state=None, return_centers=False, order='F', dtype='float32') - Generate isotropic Gaussian blobs for clustering.
 cuml.make_classification(n_samples=100, n_features=20, n_informative=2, n_redundant=2, n_repeated=0, n_classes=2, n_clusters_per_class=2, weights=None, flip_y=0.01, class_sep=1.0, hypercube=True, shift=0.0, scale=1.0, shuffle=True, random_state=None, order='F', dtype='float32', _centroids=None, _informative_covariance=None, _redundant_covariance=None, _repeated_indices=None) - Generate a random n-class classification problem.
 cuml.make_regression(n_samples=100, n_features=2, n_informative=2, n_targets=1, bias=0.0, effective_rank=None, tail_strength=0.5, noise=0.0, shuffle=True, coef=False, random_state=None, dtype='float32') - make_regression(n_samples=100, n_features=2, n_informative=2, n_targets=1, bias=0.0, effective_rank=None, tail_strength=0.5, noise=0.0, shuffle=True, coef=False, random_state=None, dtype='float32')
@@ -1758,7 +1726,7 @@ cuml.manifold.spectral_embedding.SpectralEmbedding.set_params(self, **params) - 
 cuml.manifold.spectral_embedding.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.manifold.spectral_embedding.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.manifold.spectral_embedding.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.manifold.spectral_embedding.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.manifold.spectral_embedding.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.manifold.spectral_embedding.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.manifold.spectral_embedding.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.manifold.spectral_embedding.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -1788,7 +1756,7 @@ cuml.manifold.t_sne.TSNE.set_params(self, **params) - Accepts a dict of params a
 cuml.manifold.t_sne.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.manifold.t_sne.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.manifold.t_sne.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.manifold.t_sne.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.manifold.t_sne.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.manifold.t_sne.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.manifold.t_sne.extract_knn_graph(knn_info, n_samples, n_neighbors, mem_type='device', indices_dtype='int64') - Extract the KNN graph indices and distances.
 cuml.manifold.t_sne.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
@@ -1839,7 +1807,7 @@ cuml.manifold.umap.umap.UnsupportedOnGPU.add_note(...) - Exception.add_note(note
 cuml.manifold.umap.umap.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
 cuml.manifold.umap.umap.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
 cuml.manifold.umap.umap.check_consistent_length(*arrays) -> None - Check whether all inputs have the same number of samples.
-cuml.manifold.umap.umap.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.manifold.umap.umap.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.manifold.umap.umap.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.manifold.umap.umap.check_y(y, *, dtype=None, mem_type='device', order='A', accept_multi_output=False, ensure_discrete_classes=True, return_classes=False, return_index=False) - Validate and coerce ``y`` to a supported type.
 cuml.manifold.umap.umap.coerce_metric(metric, sparse=False, build_algo='brute_force_knn') - coerce_metric(metric, sparse=False, build_algo='brute_force_knn')
@@ -1852,7 +1820,7 @@ cuml.manifold.umap.umap.is_sparse(X) - Returns whether X is sparse matrix.
 cuml.manifold.umap.umap.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.manifold.umap.umap.simplicial_set_embedding(data, graph, n_components=2, initial_alpha=1.0, a=None, b=None, gamma=1.0, negative_sample_rate=5, n_epochs=None, init='spectral', random_state=None, force_serial_epochs=None, metric='euclidean', metric_kwds=None, output_metric='euclidean', output_metric_kwds=None, verbose=False) - simplicial_set_embedding(data, graph, n_components=2, initial_alpha=1.0, a=None, b=None, gamma=1.0, negative_sample_rate=5, n_epochs=None, init='spectral', random_state=None, force_serial_epochs=None, metric='euclidean', metric_kwds=None, output_metric='euclidean', output_metric_kwds=None, verbose=False)
 cuml.manifold.utils.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.manifold.utils.cuda_kernel_factory(nvrtc_kernel_str, dtypes, kernel_name=None) - A factory wrapper function to perform some of the boiler-plate involved in
+cuml.manifold.utils.cuda_kernel_factory(source, dtypes, kernel_name=None) - A factory wrapper function to perform some of the boiler-plate involved in
 cuml.manifold.utils.extract_knn_graph(knn_info, n_samples, n_neighbors, mem_type='device', indices_dtype='int64') - Extract the KNN graph indices and distances.
 cuml.manifold.utils.is_sparse(X) - Returns whether X is sparse matrix.
 cuml.metrics.accuracy_score(y_true, y_pred, *, sample_weight=None, normalize=True) - Accuracy classification score.
@@ -1896,13 +1864,13 @@ cuml.metrics.completeness_score(labels_true, labels_pred) -> 'float' - cython_co
 cuml.metrics.confusion_matrix(y_true, y_pred, labels=None, sample_weight=None, normalize=None) -> cupy.ndarray - Compute confusion matrix to evaluate the accuracy of a classification.
 cuml.metrics.confusion_matrix.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
 cuml.metrics.confusion_matrix.check_consistent_length(*arrays) -> None - Check whether all inputs have the same number of samples.
-cuml.metrics.confusion_matrix.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False) - Validate and coerce ``sample_weight`` to a supported type.
+cuml.metrics.confusion_matrix.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False, allow_all_zero=False) - Validate and coerce ``sample_weight`` to a supported type.
 cuml.metrics.confusion_matrix.confusion_matrix(y_true, y_pred, labels=None, sample_weight=None, normalize=None) -> cupy.ndarray - Compute confusion matrix to evaluate the accuracy of a classification.
 cuml.metrics.entropy(clustering, base=None) -> 'float' - cython_entropy(clustering, base=None) -> float
 cuml.metrics.hinge_loss(y_true, pred_decision, labels=None, sample_weight=None) -> float - Calculates non-regularized hinge loss. Adapted from scikit-learn hinge loss.
 cuml.metrics.hinge_loss.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
 cuml.metrics.hinge_loss.check_consistent_length(*arrays) -> None - Check whether all inputs have the same number of samples.
-cuml.metrics.hinge_loss.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False) - Validate and coerce ``sample_weight`` to a supported type.
+cuml.metrics.hinge_loss.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False, allow_all_zero=False) - Validate and coerce ``sample_weight`` to a supported type.
 cuml.metrics.hinge_loss.check_y(y, *, dtype=None, mem_type='device', order='A', accept_multi_output=False, ensure_discrete_classes=True, return_classes=False, return_index=False) - Validate and coerce ``y`` to a supported type.
 cuml.metrics.hinge_loss.hinge_loss(y_true, pred_decision, labels=None, sample_weight=None) -> float - Calculates non-regularized hinge loss. Adapted from scikit-learn hinge loss.
 cuml.metrics.homogeneity_score(labels_true, labels_pred) -> 'float' - cython_homogeneity_score(labels_true, labels_pred) -> float
@@ -1924,17 +1892,16 @@ cuml.metrics.pairwise_distances.mlfunc(func=None, *, model_arg=Ellipsis, array_a
 cuml.metrics.pairwise_distances.nan_euclidean_distances(X, Y=None, *, squared=False, missing_values=nan, copy=True) - nan_euclidean_distances(X, Y=None, *, squared=False, missing_values=cp.nan, copy=True)
 cuml.metrics.pairwise_distances.pairwise_distances(X, Y=None, metric='euclidean', **kwds) - pairwise_distances(X, Y=None, metric='euclidean', **kwds)
 cuml.metrics.pairwise_distances.using_output_type(output_type) - Configure the output type within a context.
-cuml.metrics.pairwise_kernels(X, Y=None, metric='linear', *, filter_params=False, **kwds) - Compute the kernel between arrays X and optional array Y.
+cuml.metrics.pairwise_kernels(X, Y=None, metric='linear', *, filter_params=False, **kwds) - Compute the kernel between array X and optional array Y.
 cuml.metrics.pairwise_kernels.additive_chi2_kernel(X, Y)
-cuml.metrics.pairwise_kernels.additive_chi2_kernel_element(x, y)
 cuml.metrics.pairwise_kernels.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
 cuml.metrics.pairwise_kernels.chi2_kernel(X, Y, gamma=1.0)
 cuml.metrics.pairwise_kernels.cosine_similarity(X, Y)
-cuml.metrics.pairwise_kernels.custom_kernel(X, Y, func, **kwds)
+cuml.metrics.pairwise_kernels.cuda_kernel_factory(source, dtypes, kernel_name=None) - A factory wrapper function to perform some of the boiler-plate involved in
 cuml.metrics.pairwise_kernels.laplacian_kernel(X, Y, gamma=None)
 cuml.metrics.pairwise_kernels.linear_kernel(X, Y)
 cuml.metrics.pairwise_kernels.pairwise_distances(X, Y=None, metric='euclidean', **kwds) - pairwise_distances(X, Y=None, metric='euclidean', **kwds)
-cuml.metrics.pairwise_kernels.pairwise_kernels(X, Y=None, metric='linear', *, filter_params=False, **kwds) - Compute the kernel between arrays X and optional array Y.
+cuml.metrics.pairwise_kernels.pairwise_kernels(X, Y=None, metric='linear', *, filter_params=False, **kwds) - Compute the kernel between array X and optional array Y.
 cuml.metrics.pairwise_kernels.polynomial_kernel(X, Y, degree=3, gamma=None, coef0=1)
 cuml.metrics.pairwise_kernels.rbf_kernel(X, Y, gamma=None)
 cuml.metrics.pairwise_kernels.sigmoid_kernel(X, Y, gamma=None, coef0=1)
@@ -1942,7 +1909,7 @@ cuml.metrics.precision_recall_curve(y_true, probs_pred) - Compute precision-reca
 cuml.metrics.r2_score(y_true, y_pred, *, sample_weight=None, multioutput='uniform_average', force_finite=True) - :math:`R^2` (coefficient of determination) regression score function.
 cuml.metrics.regression.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
 cuml.metrics.regression.check_consistent_length(*arrays) -> None - Check whether all inputs have the same number of samples.
-cuml.metrics.regression.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False) - Validate and coerce ``sample_weight`` to a supported type.
+cuml.metrics.regression.check_sample_weight(sample_weight, *, dtype=None, mem_type='device', order='A', ensure_non_negative=False, allow_all_zero=False) - Validate and coerce ``sample_weight`` to a supported type.
 cuml.metrics.regression.mean_absolute_error(y_true, y_pred, sample_weight=None, multioutput='uniform_average') - Mean absolute error regression loss
 cuml.metrics.regression.mean_squared_error(y_true, y_pred, sample_weight=None, multioutput='uniform_average', squared=True) - Mean squared error regression loss
 cuml.metrics.regression.mean_squared_log_error(y_true, y_pred, sample_weight=None, multioutput='uniform_average', squared=True) - Mean squared log error regression loss
@@ -1962,21 +1929,19 @@ cuml.model_selection.StratifiedKFold(n_splits=5, *, shuffle=False, random_state=
 cuml.model_selection.StratifiedKFold.get_n_splits(self, X=None, y=None) - Returns the number of splitting iterations in the cross-validator.
 cuml.model_selection.StratifiedKFold.split(self, X, y=None) - Generate indices to split data into training and test set.
 cuml.model_selection.train_test_split(*arrays, test_size=None, train_size=None, random_state=None, shuffle=True, stratify=None) - Split arrays or matrices into random train and test subsets.
-cuml.multiclass.OneVsOneClassifier(estimator, *, verbose=False, output_type=None) - Fit one binary classifier per pair of classes. The input can be any kind
-cuml.multiclass.OneVsOneClassifier.classes_
-cuml.multiclass.OneVsOneClassifier.decision_function(self, X) - Calculate the decision function.
-cuml.multiclass.OneVsOneClassifier.fit(self, X, y, sample_weight=None) -> '_BaseMulticlassClassifier' - Fit a multiclass classifier.
+cuml.multiclass.OneVsOneClassifier(estimator, *, verbose=False, output_type=None) - One-vs-one multiclass classifier using device-resident multiclass
+cuml.multiclass.OneVsOneClassifier.decision_function(self, X) - Combine pairwise votes with normalized confidence.
+cuml.multiclass.OneVsOneClassifier.fit(self, X, y, sample_weight=None) -> 'OneVsOneClassifier' - Fit one binary estimator per class pair on device.
 cuml.multiclass.OneVsOneClassifier.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.multiclass.OneVsOneClassifier.predict(self, X) - Predict using multi class classifier.
+cuml.multiclass.OneVsOneClassifier.predict(self, X) - Predict labels from pairwise votes and confidence.
 cuml.multiclass.OneVsOneClassifier.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
 cuml.multiclass.OneVsOneClassifier.set_nvtx_annotations(self)
 cuml.multiclass.OneVsOneClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.multiclass.OneVsRestClassifier(estimator, *, verbose=False, output_type=None) - Fit one binary classifier per class. The input can be any kind of cuML
-cuml.multiclass.OneVsRestClassifier.classes_
-cuml.multiclass.OneVsRestClassifier.decision_function(self, X) - Calculate the decision function.
-cuml.multiclass.OneVsRestClassifier.fit(self, X, y, sample_weight=None) -> '_BaseMulticlassClassifier' - Fit a multiclass classifier.
+cuml.multiclass.OneVsRestClassifier(estimator, *, verbose=False, output_type=None) - One-vs-rest multiclass classifier using device-resident multiclass
+cuml.multiclass.OneVsRestClassifier.decision_function(self, X) - Return binary estimator decision scores.
+cuml.multiclass.OneVsRestClassifier.fit(self, X, y, sample_weight=None) -> 'OneVsRestClassifier' - Fit one binary estimator per class on device.
 cuml.multiclass.OneVsRestClassifier.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.multiclass.OneVsRestClassifier.predict(self, X) - Predict using multi class classifier.
+cuml.multiclass.OneVsRestClassifier.predict(self, X) - Predict class labels from binary estimator scores.
 cuml.multiclass.OneVsRestClassifier.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
 cuml.multiclass.OneVsRestClassifier.set_nvtx_annotations(self)
 cuml.multiclass.OneVsRestClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
@@ -1984,28 +1949,27 @@ cuml.multiclass.multiclass.Base(*, verbose=False, output_type=None) - Base class
 cuml.multiclass.multiclass.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.multiclass.multiclass.Base.set_nvtx_annotations(self)
 cuml.multiclass.multiclass.Base.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
+cuml.multiclass.multiclass.ClassLabels(indices, classes) - An output type for reflecting class labels.
+cuml.multiclass.multiclass.ClassLabels.to_output(self, output_type=None, index=None) - Convert this instance to a specific `output_type`.
 cuml.multiclass.multiclass.ClassifierMixin() - Mixin class for classifier estimators in cuML
 cuml.multiclass.multiclass.ClassifierMixin.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
-cuml.multiclass.multiclass.OneVsOneClassifier(estimator, *, verbose=False, output_type=None) - Fit one binary classifier per pair of classes. The input can be any kind
-cuml.multiclass.multiclass.OneVsOneClassifier.classes_
-cuml.multiclass.multiclass.OneVsOneClassifier.decision_function(self, X) - Calculate the decision function.
-cuml.multiclass.multiclass.OneVsOneClassifier.fit(self, X, y, sample_weight=None) -> '_BaseMulticlassClassifier' - Fit a multiclass classifier.
+cuml.multiclass.multiclass.OneVsOneClassifier(estimator, *, verbose=False, output_type=None) - One-vs-one multiclass classifier using device-resident multiclass
+cuml.multiclass.multiclass.OneVsOneClassifier.decision_function(self, X) - Combine pairwise votes with normalized confidence.
+cuml.multiclass.multiclass.OneVsOneClassifier.fit(self, X, y, sample_weight=None) -> 'OneVsOneClassifier' - Fit one binary estimator per class pair on device.
 cuml.multiclass.multiclass.OneVsOneClassifier.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.multiclass.multiclass.OneVsOneClassifier.predict(self, X) - Predict using multi class classifier.
+cuml.multiclass.multiclass.OneVsOneClassifier.predict(self, X) - Predict labels from pairwise votes and confidence.
 cuml.multiclass.multiclass.OneVsOneClassifier.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
 cuml.multiclass.multiclass.OneVsOneClassifier.set_nvtx_annotations(self)
 cuml.multiclass.multiclass.OneVsOneClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.multiclass.multiclass.OneVsRestClassifier(estimator, *, verbose=False, output_type=None) - Fit one binary classifier per class. The input can be any kind of cuML
-cuml.multiclass.multiclass.OneVsRestClassifier.classes_
-cuml.multiclass.multiclass.OneVsRestClassifier.decision_function(self, X) - Calculate the decision function.
-cuml.multiclass.multiclass.OneVsRestClassifier.fit(self, X, y, sample_weight=None) -> '_BaseMulticlassClassifier' - Fit a multiclass classifier.
+cuml.multiclass.multiclass.OneVsRestClassifier(estimator, *, verbose=False, output_type=None) - One-vs-rest multiclass classifier using device-resident multiclass
+cuml.multiclass.multiclass.OneVsRestClassifier.decision_function(self, X) - Return binary estimator decision scores.
+cuml.multiclass.multiclass.OneVsRestClassifier.fit(self, X, y, sample_weight=None) -> 'OneVsRestClassifier' - Fit one binary estimator per class on device.
 cuml.multiclass.multiclass.OneVsRestClassifier.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.multiclass.multiclass.OneVsRestClassifier.predict(self, X) - Predict using multi class classifier.
+cuml.multiclass.multiclass.OneVsRestClassifier.predict(self, X) - Predict class labels from binary estimator scores.
 cuml.multiclass.multiclass.OneVsRestClassifier.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
 cuml.multiclass.multiclass.OneVsRestClassifier.set_nvtx_annotations(self)
 cuml.multiclass.multiclass.OneVsRestClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.multiclass.multiclass.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
-cuml.multiclass.multiclass.exit_internal_context() - Exit an internal context.
+cuml.multiclass.multiclass.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.multiclass.multiclass.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.multiclass.multiclass.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.naive_bayes.BernoulliNB(*, alpha=1.0, binarize=0.0, fit_prior=True, class_prior=None, output_type=None, verbose=False) - Naive Bayes classifier for multivariate Bernoulli models.
@@ -2128,7 +2092,7 @@ cuml.naive_bayes.naive_bayes.ReflectedAttr() - A descriptor for enabling `output
 cuml.naive_bayes.naive_bayes.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
 cuml.naive_bayes.naive_bayes.SparseInputTagMixin() - Mixin class for estimators that can take (GPU and host) sparse inputs.
 cuml.naive_bayes.naive_bayes.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.naive_bayes.naive_bayes.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.naive_bayes.naive_bayes.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.naive_bayes.naive_bayes.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.naive_bayes.naive_bayes.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.neighbors.KNeighborsClassifier(*, n_neighbors=5, algorithm='auto', metric='euclidean', weights='uniform', p=2, algo_params=None, metric_params=None, n_jobs=None, verbose=False, output_type=None) - K-Nearest Neighbors Classifier is an instance-based learning technique,
@@ -2165,6 +2129,19 @@ cuml.neighbors.KernelDensity.score(self, X, y=None) -> 'float' - KernelDensity.s
 cuml.neighbors.KernelDensity.score_samples(self, X) - KernelDensity.score_samples(self, X)
 cuml.neighbors.KernelDensity.set_nvtx_annotations(self)
 cuml.neighbors.KernelDensity.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
+cuml.neighbors.LocalOutlierFactor(*, n_neighbors=20, algorithm='auto', metric='minkowski', p=2, algo_params=None, metric_params=None, contamination='auto', novelty=False, verbose=False, output_type=None) - Unsupervised outlier detection using the Local Outlier Factor (LOF).
+cuml.neighbors.LocalOutlierFactor.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
+cuml.neighbors.LocalOutlierFactor.decision_function(self, X) - Shifted opposite of the Local Outlier Factor of X.
+cuml.neighbors.LocalOutlierFactor.fit(self, X, y=None) -> 'LocalOutlierFactor' - Fit the local outlier factor detector from the training dataset.
+cuml.neighbors.LocalOutlierFactor.fit_predict(self, X, y=None) - Fit the model to the training set X and return the labels.
+cuml.neighbors.LocalOutlierFactor.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
+cuml.neighbors.LocalOutlierFactor.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
+cuml.neighbors.LocalOutlierFactor.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False) - NeighborsBase.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False)
+cuml.neighbors.LocalOutlierFactor.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity') - NeighborsBase.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity')
+cuml.neighbors.LocalOutlierFactor.predict(self, X) - Predict the labels (1 inlier, -1 outlier) of X according to LOF.
+cuml.neighbors.LocalOutlierFactor.score_samples(self, X) - Opposite of the Local Outlier Factor of X.
+cuml.neighbors.LocalOutlierFactor.set_nvtx_annotations(self)
+cuml.neighbors.LocalOutlierFactor.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.neighbors.NearestNeighbors(*, n_neighbors=5, radius=1.0, algorithm='auto', metric='euclidean', p=2, algo_params=None, metric_params=None, n_jobs=None, verbose=False, output_type=None) - NearestNeighbors is an queries neighborhoods from a given set of
 cuml.neighbors.NearestNeighbors.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.neighbors.NearestNeighbors.fit(self, X, y=None) -> "'NearestNeighbors'" - NeighborsBase.fit(self, X, y=None) -> 'NearestNeighbors'
@@ -2195,7 +2172,7 @@ cuml.neighbors.kernel_density.KernelDensity.set_params(self, **params) - Accepts
 cuml.neighbors.kernel_density.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.neighbors.kernel_density.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.neighbors.kernel_density.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.neighbors.kernel_density.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.neighbors.kernel_density.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.neighbors.kernel_density.check_non_negative(array, *, input_name=None) -> None - Check if all input values are non-negative.
 cuml.neighbors.kernel_density.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.neighbors.kernel_density.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
@@ -2335,6 +2312,34 @@ cuml.neighbors.kneighbors_regressor_mg.NearestNeighborsMG.radius_neighbors_graph
 cuml.neighbors.kneighbors_regressor_mg.NearestNeighborsMG.set_nvtx_annotations(self)
 cuml.neighbors.kneighbors_regressor_mg.NearestNeighborsMG.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.neighbors.kneighbors_regressor_mg.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor(*, n_neighbors=20, algorithm='auto', metric='minkowski', p=2, algo_params=None, metric_params=None, contamination='auto', novelty=False, verbose=False, output_type=None) - Unsupervised outlier detection using the Local Outlier Factor (LOF).
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.decision_function(self, X) - Shifted opposite of the Local Outlier Factor of X.
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.fit(self, X, y=None) -> 'LocalOutlierFactor' - Fit the local outlier factor detector from the training dataset.
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.fit_predict(self, X, y=None) - Fit the model to the training set X and return the labels.
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False) - NeighborsBase.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False)
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity') - NeighborsBase.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity')
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.predict(self, X) - Predict the labels (1 inlier, -1 outlier) of X according to LOF.
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.score_samples(self, X) - Opposite of the Local Outlier Factor of X.
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.set_nvtx_annotations(self)
+cuml.neighbors.local_outlier_factor.LocalOutlierFactor.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
+cuml.neighbors.local_outlier_factor.NeighborsBase(*, n_neighbors=5, algorithm='auto', metric='euclidean', p=2, algo_params=None, metric_params=None, n_jobs=None, verbose=False, output_type=None) - Base class for `cuml.neighbors` models
+cuml.neighbors.local_outlier_factor.NeighborsBase.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
+cuml.neighbors.local_outlier_factor.NeighborsBase.fit(self, X, y=None) -> "'NearestNeighbors'" - NeighborsBase.fit(self, X, y=None) -> 'NearestNeighbors'
+cuml.neighbors.local_outlier_factor.NeighborsBase.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
+cuml.neighbors.local_outlier_factor.NeighborsBase.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
+cuml.neighbors.local_outlier_factor.NeighborsBase.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False) - NeighborsBase.kneighbors(self, X=None, n_neighbors=None, return_distance=True, *, two_pass_precision=False)
+cuml.neighbors.local_outlier_factor.NeighborsBase.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity') - NeighborsBase.kneighbors_graph(self, X=None, n_neighbors=None, mode='connectivity')
+cuml.neighbors.local_outlier_factor.NeighborsBase.set_nvtx_annotations(self)
+cuml.neighbors.local_outlier_factor.NeighborsBase.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
+cuml.neighbors.local_outlier_factor.ReflectedAttr() - A descriptor for enabling `output_type` reflection on an attribute.
+cuml.neighbors.local_outlier_factor.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
+cuml.neighbors.local_outlier_factor.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
+cuml.neighbors.local_outlier_factor.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
+cuml.neighbors.local_outlier_factor.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
+cuml.neighbors.local_outlier_factor.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
 cuml.neighbors.nearest_neighbors.ApproxIndex(...) - An approximate nearest neighbors index (IVFQ or IVFFlat)
 cuml.neighbors.nearest_neighbors.ApproxIndex.build(X, metric, algorithm, params=None, p=2.0) - ApproxIndex.build(X, metric, algorithm, params=None, float p=2)
 cuml.neighbors.nearest_neighbors.ApproxIndex.kneighbors(self, X, n_neighbors) - ApproxIndex.kneighbors(self, X, int n_neighbors)
@@ -2377,7 +2382,7 @@ cuml.neighbors.nearest_neighbors.UnsupportedOnGPU.add_note(...) - Exception.add_
 cuml.neighbors.nearest_neighbors.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
 cuml.neighbors.nearest_neighbors.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
 cuml.neighbors.nearest_neighbors.check_features(estimator, X, reset=False) -> None - Check or set ``n_features_in_`` and ``feature_names_in_``.
-cuml.neighbors.nearest_neighbors.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.neighbors.nearest_neighbors.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.neighbors.nearest_neighbors.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.neighbors.nearest_neighbors.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.neighbors.nearest_neighbors.insert_into_docstring(parameters=False, return_values=False) - Decorator to insert a single entry into an existing docstring. Use
@@ -2502,11 +2507,10 @@ cuml.preprocessing.Normalizer.set_nvtx_annotations(self)
 cuml.preprocessing.Normalizer.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.preprocessing.Normalizer.transform(self, X, copy=None) - Scale each non zero row of X to unit norm
 cuml.preprocessing.OneHotEncoder(*, categories='auto', drop=None, sparse_output=True, dtype=<class 'numpy.float32'>, handle_unknown='error', output_type=None, verbose=False) - Encode categorical features as a one-hot numeric array.
-cuml.preprocessing.OneHotEncoder.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
+cuml.preprocessing.OneHotEncoder.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn estimator.
 cuml.preprocessing.OneHotEncoder.fit(self, X, y=None) -> 'OneHotEncoder' - Fit OneHotEncoder to X.
 cuml.preprocessing.OneHotEncoder.fit_transform(self, X, y=None) - Fit OneHotEncoder to X, then transform X.
 cuml.preprocessing.OneHotEncoder.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
-cuml.preprocessing.OneHotEncoder.get_feature_names(self, input_features=None) - Return feature names for output features.
 cuml.preprocessing.OneHotEncoder.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.preprocessing.OneHotEncoder.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.preprocessing.OneHotEncoder.inverse_transform(self, X) - Convert the data back to the original representation.
@@ -2514,8 +2518,10 @@ cuml.preprocessing.OneHotEncoder.set_nvtx_annotations(self)
 cuml.preprocessing.OneHotEncoder.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.preprocessing.OneHotEncoder.transform(self, X) - Transform X using one-hot encoding.
 cuml.preprocessing.OrdinalEncoder(*, categories='auto', dtype=<class 'numpy.float64'>, handle_unknown='error', verbose=False, output_type=None) -> None - Encode categorical features as an integer array.
+cuml.preprocessing.OrdinalEncoder.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn estimator.
 cuml.preprocessing.OrdinalEncoder.fit(self, X, y=None) -> 'OrdinalEncoder' - Fit OrdinalEncoder to X.
 cuml.preprocessing.OrdinalEncoder.fit_transform(self, X, y=None) - Fit OrdinalEncoder to X, then transform X.
+cuml.preprocessing.OrdinalEncoder.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.preprocessing.OrdinalEncoder.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.preprocessing.OrdinalEncoder.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.preprocessing.OrdinalEncoder.inverse_transform(self, X) - Convert the data back to the original representation.
@@ -2525,7 +2531,6 @@ cuml.preprocessing.OrdinalEncoder.transform(self, X) - Transform X using ordinal
 cuml.preprocessing.PolynomialFeatures(*args, **kwargs) - Generate polynomial and interaction features.
 cuml.preprocessing.PolynomialFeatures.fit(self, X, y=None) -> 'PolynomialFeatures' - Compute number of output features.
 cuml.preprocessing.PolynomialFeatures.fit_transform(self, X, y=None, **fit_params) - Fit to data, then transform it.
-cuml.preprocessing.PolynomialFeatures.get_feature_names(self, input_features=None) - Return feature names for output features.
 cuml.preprocessing.PolynomialFeatures.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.preprocessing.PolynomialFeatures.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.preprocessing.PolynomialFeatures.powers_
@@ -2595,17 +2600,14 @@ cuml.preprocessing.encoders.Base(*, verbose=False, output_type=None) - Base clas
 cuml.preprocessing.encoders.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.preprocessing.encoders.Base.set_nvtx_annotations(self)
 cuml.preprocessing.encoders.Base.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.preprocessing.encoders.DeprecatedGetFeatureNamesMixin() - Defines the deprecated `get_feature_names` method.
-cuml.preprocessing.encoders.DeprecatedGetFeatureNamesMixin.get_feature_names(self, input_features=None) - Return feature names for output features.
 cuml.preprocessing.encoders.InteropMixin() - A mixin for enabling conversion of a cuml estimator to/from its
 cuml.preprocessing.encoders.InteropMixin.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
 cuml.preprocessing.encoders.InteropMixin.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.preprocessing.encoders.OneHotEncoder(*, categories='auto', drop=None, sparse_output=True, dtype=<class 'numpy.float32'>, handle_unknown='error', output_type=None, verbose=False) - Encode categorical features as a one-hot numeric array.
-cuml.preprocessing.encoders.OneHotEncoder.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn (or scikit-learn
+cuml.preprocessing.encoders.OneHotEncoder.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn estimator.
 cuml.preprocessing.encoders.OneHotEncoder.fit(self, X, y=None) -> 'OneHotEncoder' - Fit OneHotEncoder to X.
 cuml.preprocessing.encoders.OneHotEncoder.fit_transform(self, X, y=None) - Fit OneHotEncoder to X, then transform X.
 cuml.preprocessing.encoders.OneHotEncoder.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
-cuml.preprocessing.encoders.OneHotEncoder.get_feature_names(self, input_features=None) - Return feature names for output features.
 cuml.preprocessing.encoders.OneHotEncoder.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.preprocessing.encoders.OneHotEncoder.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.preprocessing.encoders.OneHotEncoder.inverse_transform(self, X) - Convert the data back to the original representation.
@@ -2613,8 +2615,10 @@ cuml.preprocessing.encoders.OneHotEncoder.set_nvtx_annotations(self)
 cuml.preprocessing.encoders.OneHotEncoder.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.preprocessing.encoders.OneHotEncoder.transform(self, X) - Transform X using one-hot encoding.
 cuml.preprocessing.encoders.OrdinalEncoder(*, categories='auto', dtype=<class 'numpy.float64'>, handle_unknown='error', verbose=False, output_type=None) -> None - Encode categorical features as an integer array.
+cuml.preprocessing.encoders.OrdinalEncoder.as_sklearn(self) - Convert this estimator into an equivalent scikit-learn estimator.
 cuml.preprocessing.encoders.OrdinalEncoder.fit(self, X, y=None) -> 'OrdinalEncoder' - Fit OrdinalEncoder to X.
 cuml.preprocessing.encoders.OrdinalEncoder.fit_transform(self, X, y=None) - Fit OrdinalEncoder to X, then transform X.
+cuml.preprocessing.encoders.OrdinalEncoder.from_sklearn(model) - Create a cuml estimator from a scikit-learn estimator.
 cuml.preprocessing.encoders.OrdinalEncoder.get_feature_names_out(self, input_features=None) - Get output feature names for transformation.
 cuml.preprocessing.encoders.OrdinalEncoder.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.preprocessing.encoders.OrdinalEncoder.inverse_transform(self, X) - Convert the data back to the original representation.
@@ -2702,7 +2706,7 @@ cuml.random_projection.random_projection.SparseRandomProjection.get_params(self,
 cuml.random_projection.random_projection.SparseRandomProjection.set_nvtx_annotations(self)
 cuml.random_projection.random_projection.SparseRandomProjection.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.random_projection.random_projection.SparseRandomProjection.transform(self, X) - Project the data by taking the matrix product with the random matrix.
-cuml.random_projection.random_projection.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.random_projection.random_projection.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.random_projection.random_projection.check_random_seed(random_state) -> int - Turn a `random_state` argument into a seed.
 cuml.random_projection.random_projection.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.random_projection.random_projection.johnson_lindenstrauss_min_dim(n_samples, eps=0.1) - Find a 'safe' number of components to randomly project to.
@@ -2747,6 +2751,8 @@ cuml.solvers.cd_mg.CDMG.set_nvtx_annotations(self)
 cuml.solvers.cd_mg.CDMG.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
 cuml.solvers.cd_mg.MGFitMixin(*, handle, **kwargs)
 cuml.solvers.cd_mg.MGFitMixin.fit(self, input_data, n_rows, n_cols, parts_rank_size, rank) - Fit function for MNMG linear regression classes
+cuml.solvers.nnls(A, b, masks=None, b_index=None, *, max_iter=None, tol=1e-06, compute_rnorm=True) - nnls(A, b, masks=None, b_index=None, *, max_iter=None, tol=1e-6, compute_rnorm=True)
+cuml.solvers.nnls.nnls(A, b, masks=None, b_index=None, *, max_iter=None, tol=1e-06, compute_rnorm=True) - nnls(A, b, masks=None, b_index=None, *, max_iter=None, tol=1e-6, compute_rnorm=True)
 cuml.solvers.qn.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
 cuml.solvers.qn.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
 cuml.solvers.qn.Base.set_nvtx_annotations(self)
@@ -2762,7 +2768,7 @@ cuml.solvers.qn.ReflectedAttr() - A descriptor for enabling `output_type` reflec
 cuml.solvers.qn.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
 cuml.solvers.qn.accuracy_score(y_true, y_pred, *, sample_weight=None, normalize=True) - Accuracy classification score.
 cuml.solvers.qn.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.solvers.qn.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.solvers.qn.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.solvers.qn.fit_qn(estimator, X, y, sample_weight=None, *, loss='l2', class_weight=None, fit_intercept=True, l1_strength=0.0, l2_strength=0.0, max_iter=1000, tol=0.0001, delta=None, linesearch_max_iter=50, lbfgs_memory=5, penalty_normalized=True, init_coef=None, verbose=<level_enum.warn: 3>, return_classes=False) - fit_qn(estimator, X, y, sample_weight=None, *, loss='l2', class_weight=None, bool fit_intercept=True, double l1_strength=0.0, double l2_strength=0.0, int max_iter=1000, double tol=1e-4, delta=None, int linesearch_max_iter=50, int lbfgs_memory=5, bool penalty_normalized=True, init_coef=None, level_enum verbose=level_enum.warn, return_classes=False)
 cuml.solvers.qn.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.solvers.qn.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
@@ -2781,7 +2787,7 @@ cuml.solvers.sgd.SGD.get_params(self, deep=True) - Returns a dict of all params 
 cuml.solvers.sgd.SGD.predict(self, X) - SGD.predict(self, X)
 cuml.solvers.sgd.SGD.set_nvtx_annotations(self)
 cuml.solvers.sgd.SGD.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.solvers.sgd.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.solvers.sgd.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.solvers.sgd.fit_sgd(estimator, X, y, *, return_classes=False, loss='squared_loss', penalty=None, alpha=0.0001, l1_ratio=0.15, fit_intercept=True, epochs=1000, tol=0.001, shuffle=True, learning_rate='constant', eta0=0.001, power_t=0.5, batch_size=32, n_iter_no_change=5) - fit_sgd(estimator, X, y, *, return_classes=False, loss='squared_loss', penalty=None, double alpha=0.0001, double l1_ratio=0.15, bool fit_intercept=True, int epochs=1000, double tol=1e-3, bool shuffle=True, learning_rate='constant', double eta0=0.001, double power_t=0.5, int batch_size=32, int n_iter_no_change=5)
 cuml.solvers.sgd.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.solvers.sgd.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
@@ -2852,21 +2858,19 @@ cuml.svm.svc.ClassLabels(indices, classes) - An output type for reflecting class
 cuml.svm.svc.ClassLabels.to_output(self, output_type=None, index=None) - Convert this instance to a specific `output_type`.
 cuml.svm.svc.ClassifierMixin() - Mixin class for classifier estimators in cuML
 cuml.svm.svc.ClassifierMixin.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
-cuml.svm.svc.OneVsOneClassifier(estimator, *, verbose=False, output_type=None) - Fit one binary classifier per pair of classes. The input can be any kind
-cuml.svm.svc.OneVsOneClassifier.classes_
-cuml.svm.svc.OneVsOneClassifier.decision_function(self, X) - Calculate the decision function.
-cuml.svm.svc.OneVsOneClassifier.fit(self, X, y, sample_weight=None) -> '_BaseMulticlassClassifier' - Fit a multiclass classifier.
+cuml.svm.svc.OneVsOneClassifier(estimator, *, verbose=False, output_type=None) - One-vs-one multiclass classifier using device-resident multiclass
+cuml.svm.svc.OneVsOneClassifier.decision_function(self, X) - Combine pairwise votes with normalized confidence.
+cuml.svm.svc.OneVsOneClassifier.fit(self, X, y, sample_weight=None) -> 'OneVsOneClassifier' - Fit one binary estimator per class pair on device.
 cuml.svm.svc.OneVsOneClassifier.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.svm.svc.OneVsOneClassifier.predict(self, X) - Predict using multi class classifier.
+cuml.svm.svc.OneVsOneClassifier.predict(self, X) - Predict labels from pairwise votes and confidence.
 cuml.svm.svc.OneVsOneClassifier.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
 cuml.svm.svc.OneVsOneClassifier.set_nvtx_annotations(self)
 cuml.svm.svc.OneVsOneClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.svm.svc.OneVsRestClassifier(estimator, *, verbose=False, output_type=None) - Fit one binary classifier per class. The input can be any kind of cuML
-cuml.svm.svc.OneVsRestClassifier.classes_
-cuml.svm.svc.OneVsRestClassifier.decision_function(self, X) - Calculate the decision function.
-cuml.svm.svc.OneVsRestClassifier.fit(self, X, y, sample_weight=None) -> '_BaseMulticlassClassifier' - Fit a multiclass classifier.
+cuml.svm.svc.OneVsRestClassifier(estimator, *, verbose=False, output_type=None) - One-vs-rest multiclass classifier using device-resident multiclass
+cuml.svm.svc.OneVsRestClassifier.decision_function(self, X) - Return binary estimator decision scores.
+cuml.svm.svc.OneVsRestClassifier.fit(self, X, y, sample_weight=None) -> 'OneVsRestClassifier' - Fit one binary estimator per class on device.
 cuml.svm.svc.OneVsRestClassifier.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.svm.svc.OneVsRestClassifier.predict(self, X) - Predict using multi class classifier.
+cuml.svm.svc.OneVsRestClassifier.predict(self, X) - Predict class labels from binary estimator scores.
 cuml.svm.svc.OneVsRestClassifier.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for classifier estimators based on mean accuracy.
 cuml.svm.svc.OneVsRestClassifier.set_nvtx_annotations(self)
 cuml.svm.svc.OneVsRestClassifier.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
@@ -2896,7 +2900,7 @@ cuml.svm.svc.UnsupportedOnCPU.with_traceback(...) - Exception.with_traceback(tb)
 cuml.svm.svc.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.svm.svc.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.svm.svc.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.svm.svc.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.svm.svc.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.svm.svc.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.svm.svc.is_sparse(X) - Returns whether X is sparse matrix.
 cuml.svm.svc.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -2922,7 +2926,7 @@ cuml.svm.svm_base.SparseInputTagMixin() - Mixin class for estimators that can ta
 cuml.svm.svm_base.UnsupportedOnGPU(...) - An exception raised when a conversion of a CPU to a GPU estimator isn't supported
 cuml.svm.svm_base.UnsupportedOnGPU.add_note(...) - Exception.add_note(note) --
 cuml.svm.svm_base.UnsupportedOnGPU.with_traceback(...) - Exception.with_traceback(tb) --
-cuml.svm.svm_base.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.svm.svm_base.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.svm.svm_base.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
 cuml.svm.svm_base.is_sparse(X) - Returns whether X is sparse matrix.
 cuml.svm.svm_base.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -2945,7 +2949,7 @@ cuml.svm.svr.SVR.predict(self, X) - Predicts the values for X.
 cuml.svm.svr.SVR.score(self, X, y, sample_weight=None, **kwargs) - Scoring function for regression estimators
 cuml.svm.svr.SVR.set_nvtx_annotations(self)
 cuml.svm.svr.SVR.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.svm.svr.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
+cuml.svm.svr.check_inputs(estimator, X, y=Ellipsis, sample_weight=Ellipsis, *, accept_sparse=False, accept_large_sparse=False, dtype=None, y_dtype=Ellipsis, sample_weight_dtype=Ellipsis, sample_weight_allow_all_zero=False, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_min_samples=1, ensure_min_features=1, accept_multi_output=False, return_classes=False, return_index=False, reset=False) - Validate and coerce common inputs to an estimator method.
 cuml.svm.svr.generate_docstring(X='dense', X_shape='(n_samples, n_features)', y='dense', y_shape='(n_samples, 1)', skip_parameters=[], skip_parameters_heading=False, prepend_parameters=True, parameters=False, return_values=False) - Decorator to generate dostrings of common functions in the codebase.
 cuml.svm.svr.is_sparse(X) - Returns whether X is sparse matrix.
 cuml.svm.svr.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
@@ -2988,131 +2992,9 @@ cuml.testing.utils.assert_array_equal(a, b, unit_tol=0.0001, total_tol=0.0001, w
 cuml.testing.utils.assert_dbscan_equal(ref, actual, X, core_indices, eps) - Utility function to compare two numpy label arrays.
 cuml.testing.utils.compare_svm(svm1, svm2, X, y, b_tol=None, coef_tol=None, report_summary=False, cmp_decision_func=False) - Compares two svm classifiers
 cuml.testing.utils.convert_arrays(obj, output_type='cupy', index=None, one_col_2d_as_series=True) - Convert arrays in `obj` to the specified `output_type`.
-cuml.testing.utils.generate_random_labels(random_generation_lambda, seed=1234, as_cupy=False) - Generates random labels to act as ground_truth and predictions for tests.
 cuml.testing.utils.get_all_base_subclasses() -> dict[str, type] - Returns all currently defined subclasses of `cuml.Base`,
 cuml.testing.utils.get_shap_values(model, explainer, background_dataset, explained_dataset, api_type='shap_values')
 cuml.testing.utils.quality_param(*args, **kwargs)
 cuml.testing.utils.stress_param(*args, **kwargs)
 cuml.testing.utils.svm_array_equal(a, b, tol=1e-06, relative_diff=True, report_summary=False)
 cuml.testing.utils.unit_param(*args, **kwargs)
-cuml.tsa.ARIMA(endog, *, order: 'Tuple[int, int, int]' = (1, 1, 1), seasonal_order: 'Tuple[int, int, int, int]' = (0, 0, 0, 0), exog=None, fit_intercept=True, simple_differencing=True, verbose=False, output_type=None) - Implements a batched ARIMA model for in- and out-of-sample
-cuml.tsa.ARIMA.aic - ARIMA.aic(self)
-cuml.tsa.ARIMA.aicc - ARIMA.aicc(self)
-cuml.tsa.ARIMA.bic - ARIMA.bic(self)
-cuml.tsa.ARIMA.complexity - ARIMA.complexity(self)
-cuml.tsa.ARIMA.fit(self, start_params: 'Optional[Mapping[str, object]]' = None, opt_disp: 'int' = -1, h: 'float' = 1e-08, maxiter: 'int' = 1000, method='ml', truncate: 'int' = 0) -> "'ARIMA'" - ARIMA.fit(self, start_params: Optional[Mapping[str, object]] = None, int opt_disp: int = -1, double h: float = 1e-8, int maxiter: int = 1000, method='ml', int truncate: int = 0) -> 'ARIMA'
-cuml.tsa.ARIMA.forecast(self, nsteps: 'int', level=None, exog=None) - ARIMA.forecast(self, int nsteps: int, level=None, exog=None)
-cuml.tsa.ARIMA.get_fit_params(self) - ARIMA.get_fit_params(self)
-cuml.tsa.ARIMA.get_params(self, deep=True) - ARIMA.get_params(self, deep=True)
-cuml.tsa.ARIMA.llf - ARIMA.llf(self)
-cuml.tsa.ARIMA.pack(self) -> 'np.ndarray' - ARIMA.pack(self) -> np.ndarray
-cuml.tsa.ARIMA.predict(self, start=0, end=None, level=None, exog=None) - ARIMA.predict(self, start=0, end=None, level=None, exog=None)
-cuml.tsa.ARIMA.set_fit_params(self, params: 'Mapping[str, object]') - ARIMA.set_fit_params(self, params: Mapping[str, object])
-cuml.tsa.ARIMA.set_nvtx_annotations(self)
-cuml.tsa.ARIMA.set_params(self, **params) - ARIMA.set_params(self, **params)
-cuml.tsa.ARIMA.unpack(self, x: 'Union[list, np.ndarray]') - ARIMA.unpack(self, x: Union[list, np.ndarray])
-cuml.tsa.ExponentialSmoothing(endog, *, seasonal='additive', seasonal_periods=2, start_periods=2, ts_num=1, eps=0.00224, verbose=False, output_type=None) - Implements a HoltWinters time series analysis model which is used in
-cuml.tsa.ExponentialSmoothing.fit(self) -> "'ExponentialSmoothing'" - ExponentialSmoothing.fit(self) -> 'ExponentialSmoothing'
-cuml.tsa.ExponentialSmoothing.forecast(self, h=1, index=None) - ExponentialSmoothing.forecast(self, h=1, index=None)
-cuml.tsa.ExponentialSmoothing.get_level(self, index=None) - ExponentialSmoothing.get_level(self, index=None)
-cuml.tsa.ExponentialSmoothing.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.tsa.ExponentialSmoothing.get_season(self, index=None) - ExponentialSmoothing.get_season(self, index=None)
-cuml.tsa.ExponentialSmoothing.get_trend(self, index=None) - ExponentialSmoothing.get_trend(self, index=None)
-cuml.tsa.ExponentialSmoothing.score(self, index=None) - ExponentialSmoothing.score(self, index=None)
-cuml.tsa.ExponentialSmoothing.set_nvtx_annotations(self)
-cuml.tsa.ExponentialSmoothing.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.tsa.arima.ARIMA(endog, *, order: 'Tuple[int, int, int]' = (1, 1, 1), seasonal_order: 'Tuple[int, int, int, int]' = (0, 0, 0, 0), exog=None, fit_intercept=True, simple_differencing=True, verbose=False, output_type=None) - Implements a batched ARIMA model for in- and out-of-sample
-cuml.tsa.arima.ARIMA.aic - ARIMA.aic(self)
-cuml.tsa.arima.ARIMA.aicc - ARIMA.aicc(self)
-cuml.tsa.arima.ARIMA.bic - ARIMA.bic(self)
-cuml.tsa.arima.ARIMA.complexity - ARIMA.complexity(self)
-cuml.tsa.arima.ARIMA.fit(self, start_params: 'Optional[Mapping[str, object]]' = None, opt_disp: 'int' = -1, h: 'float' = 1e-08, maxiter: 'int' = 1000, method='ml', truncate: 'int' = 0) -> "'ARIMA'" - ARIMA.fit(self, start_params: Optional[Mapping[str, object]] = None, int opt_disp: int = -1, double h: float = 1e-8, int maxiter: int = 1000, method='ml', int truncate: int = 0) -> 'ARIMA'
-cuml.tsa.arima.ARIMA.forecast(self, nsteps: 'int', level=None, exog=None) - ARIMA.forecast(self, int nsteps: int, level=None, exog=None)
-cuml.tsa.arima.ARIMA.get_fit_params(self) - ARIMA.get_fit_params(self)
-cuml.tsa.arima.ARIMA.get_params(self, deep=True) - ARIMA.get_params(self, deep=True)
-cuml.tsa.arima.ARIMA.llf - ARIMA.llf(self)
-cuml.tsa.arima.ARIMA.pack(self) -> 'np.ndarray' - ARIMA.pack(self) -> np.ndarray
-cuml.tsa.arima.ARIMA.predict(self, start=0, end=None, level=None, exog=None) - ARIMA.predict(self, start=0, end=None, level=None, exog=None)
-cuml.tsa.arima.ARIMA.set_fit_params(self, params: 'Mapping[str, object]') - ARIMA.set_fit_params(self, params: Mapping[str, object])
-cuml.tsa.arima.ARIMA.set_nvtx_annotations(self)
-cuml.tsa.arima.ARIMA.set_params(self, **params) - ARIMA.set_params(self, **params)
-cuml.tsa.arima.ARIMA.unpack(self, x: 'Union[list, np.ndarray]') - ARIMA.unpack(self, x: Union[list, np.ndarray])
-cuml.tsa.arima.ARIMAParamsWrapper(...) - A wrapper class for ARIMAParams
-cuml.tsa.arima.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
-cuml.tsa.arima.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.tsa.arima.Base.set_nvtx_annotations(self)
-cuml.tsa.arima.Base.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.tsa.arima.ReflectedAttr() - A descriptor for enabling `output_type` reflection on an attribute.
-cuml.tsa.arima.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
-cuml.tsa.arima.batched_fmin_lbfgs_b(func, x0, num_batches, fprime=None, args=(), bounds=None, m=10, factr=10000000.0, pgtol=1e-05, epsilon=1e-08, iprint=-1, maxiter=15000, maxls=20) - A batch-aware L-BFGS-B implementation to minimize a loss function `f` given
-cuml.tsa.arima.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.tsa.arima.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
-cuml.tsa.arima.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
-cuml.tsa.arima.warn_deprecated_tsa_api(api_name, *, stacklevel=2)
-cuml.tsa.auto_arima.ARIMA(endog, *, order: 'Tuple[int, int, int]' = (1, 1, 1), seasonal_order: 'Tuple[int, int, int, int]' = (0, 0, 0, 0), exog=None, fit_intercept=True, simple_differencing=True, verbose=False, output_type=None) - Implements a batched ARIMA model for in- and out-of-sample
-cuml.tsa.auto_arima.ARIMA.aic - ARIMA.aic(self)
-cuml.tsa.auto_arima.ARIMA.aicc - ARIMA.aicc(self)
-cuml.tsa.auto_arima.ARIMA.bic - ARIMA.bic(self)
-cuml.tsa.auto_arima.ARIMA.complexity - ARIMA.complexity(self)
-cuml.tsa.auto_arima.ARIMA.fit(self, start_params: 'Optional[Mapping[str, object]]' = None, opt_disp: 'int' = -1, h: 'float' = 1e-08, maxiter: 'int' = 1000, method='ml', truncate: 'int' = 0) -> "'ARIMA'" - ARIMA.fit(self, start_params: Optional[Mapping[str, object]] = None, int opt_disp: int = -1, double h: float = 1e-8, int maxiter: int = 1000, method='ml', int truncate: int = 0) -> 'ARIMA'
-cuml.tsa.auto_arima.ARIMA.forecast(self, nsteps: 'int', level=None, exog=None) - ARIMA.forecast(self, int nsteps: int, level=None, exog=None)
-cuml.tsa.auto_arima.ARIMA.get_fit_params(self) - ARIMA.get_fit_params(self)
-cuml.tsa.auto_arima.ARIMA.get_params(self, deep=True) - ARIMA.get_params(self, deep=True)
-cuml.tsa.auto_arima.ARIMA.llf - ARIMA.llf(self)
-cuml.tsa.auto_arima.ARIMA.pack(self) -> 'np.ndarray' - ARIMA.pack(self) -> np.ndarray
-cuml.tsa.auto_arima.ARIMA.predict(self, start=0, end=None, level=None, exog=None) - ARIMA.predict(self, start=0, end=None, level=None, exog=None)
-cuml.tsa.auto_arima.ARIMA.set_fit_params(self, params: 'Mapping[str, object]') - ARIMA.set_fit_params(self, params: Mapping[str, object])
-cuml.tsa.auto_arima.ARIMA.set_nvtx_annotations(self)
-cuml.tsa.auto_arima.ARIMA.set_params(self, **params) - ARIMA.set_params(self, **params)
-cuml.tsa.auto_arima.ARIMA.unpack(self, x: 'Union[list, np.ndarray]') - ARIMA.unpack(self, x: Union[list, np.ndarray])
-cuml.tsa.auto_arima.AutoARIMA(endog, *, simple_differencing=True, verbose=False, output_type=None) - Implements a batched auto-ARIMA model for in- and out-of-sample
-cuml.tsa.auto_arima.AutoARIMA.fit(self, h: 'float' = 1e-08, maxiter: 'int' = 1000, method='ml', truncate: 'int' = 0) - AutoARIMA.fit(self, double h: float = 1e-8, int maxiter: int = 1000, method='ml', int truncate: int = 0)
-cuml.tsa.auto_arima.AutoARIMA.forecast(self, nsteps: 'int', level=None) - AutoARIMA.forecast(self, int nsteps: int, level=None)
-cuml.tsa.auto_arima.AutoARIMA.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.tsa.auto_arima.AutoARIMA.predict(self, start=0, end=None, level=None) - AutoARIMA.predict(self, start=0, end=None, level=None)
-cuml.tsa.auto_arima.AutoARIMA.search(self, s=None, d=range(0, 3), D=range(0, 2), p=range(1, 4), q=range(1, 4), P=range(0, 3), Q=range(0, 3), fit_intercept='auto', ic='aicc', test='kpss', seasonal_test='seas', h: 'float' = 1e-08, maxiter: 'int' = 1000, method='auto', truncate: 'int' = 0) - AutoARIMA.search(self, s=None, d=range(3), D=range(2), p=range(1, 4), q=range(1, 4), P=range(3), Q=range(3), fit_intercept='auto', ic='aicc', test='kpss', seasonal_test='seas', double h: float = 1e-8, int maxiter: int = 1000, method='auto', int truncate: int = 0)
-cuml.tsa.auto_arima.AutoARIMA.set_nvtx_annotations(self)
-cuml.tsa.auto_arima.AutoARIMA.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.tsa.auto_arima.AutoARIMA.summary(self) - AutoARIMA.summary(self)
-cuml.tsa.auto_arima.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
-cuml.tsa.auto_arima.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.tsa.auto_arima.Base.set_nvtx_annotations(self)
-cuml.tsa.auto_arima.Base.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.tsa.auto_arima.ReflectedAttr() - A descriptor for enabling `output_type` reflection on an attribute.
-cuml.tsa.auto_arima.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
-cuml.tsa.auto_arima.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.tsa.auto_arima.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
-cuml.tsa.auto_arima.kpss_test(y, d=0, D=0, s=0, pval_threshold=0.05) - kpss_test(y, int d=0, int D=0, int s=0, double pval_threshold=0.05)
-cuml.tsa.auto_arima.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
-cuml.tsa.auto_arima.seas_test(y, s) - Perform Wang, Smith & Hyndman's test to decide whether seasonal
-cuml.tsa.auto_arima.warn_deprecated_tsa_api(api_name, *, stacklevel=2)
-cuml.tsa.batched_lbfgs.batched_fmin_lbfgs_b(func, x0, num_batches, fprime=None, args=(), bounds=None, m=10, factr=10000000.0, pgtol=1e-05, epsilon=1e-08, iprint=-1, maxiter=15000, maxls=20) - A batch-aware L-BFGS-B implementation to minimize a loss function `f` given
-cuml.tsa.holtwinters.Base(*, verbose=False, output_type=None) - Base class for cuml estimators.
-cuml.tsa.holtwinters.Base.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.tsa.holtwinters.Base.set_nvtx_annotations(self)
-cuml.tsa.holtwinters.Base.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.tsa.holtwinters.ExponentialSmoothing(endog, *, seasonal='additive', seasonal_periods=2, start_periods=2, ts_num=1, eps=0.00224, verbose=False, output_type=None) - Implements a HoltWinters time series analysis model which is used in
-cuml.tsa.holtwinters.ExponentialSmoothing.fit(self) -> "'ExponentialSmoothing'" - ExponentialSmoothing.fit(self) -> 'ExponentialSmoothing'
-cuml.tsa.holtwinters.ExponentialSmoothing.forecast(self, h=1, index=None) - ExponentialSmoothing.forecast(self, h=1, index=None)
-cuml.tsa.holtwinters.ExponentialSmoothing.get_level(self, index=None) - ExponentialSmoothing.get_level(self, index=None)
-cuml.tsa.holtwinters.ExponentialSmoothing.get_params(self, deep=True) - Returns a dict of all params owned by this class. If the child class
-cuml.tsa.holtwinters.ExponentialSmoothing.get_season(self, index=None) - ExponentialSmoothing.get_season(self, index=None)
-cuml.tsa.holtwinters.ExponentialSmoothing.get_trend(self, index=None) - ExponentialSmoothing.get_trend(self, index=None)
-cuml.tsa.holtwinters.ExponentialSmoothing.score(self, index=None) - ExponentialSmoothing.score(self, index=None)
-cuml.tsa.holtwinters.ExponentialSmoothing.set_nvtx_annotations(self)
-cuml.tsa.holtwinters.ExponentialSmoothing.set_params(self, **params) - Accepts a dict of params and updates the corresponding ones owned by
-cuml.tsa.holtwinters.ReflectedAttr() - A descriptor for enabling `output_type` reflection on an attribute.
-cuml.tsa.holtwinters.ReflectedAttr.Cache(value) - A cache for conversions of values per `output_type`
-cuml.tsa.holtwinters.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.tsa.holtwinters.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
-cuml.tsa.holtwinters.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
-cuml.tsa.holtwinters.warn_deprecated_tsa_api(api_name, *, stacklevel=2)
-cuml.tsa.seasonality.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.tsa.seasonality.deprecated_tsa_api(api_name)
-cuml.tsa.seasonality.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.
-cuml.tsa.seasonality.seas_test(y, s) - Perform Wang, Smith & Hyndman's test to decide whether seasonal
-cuml.tsa.stationarity.check_array(array, *, accept_sparse=False, accept_large_sparse=False, dtype=None, mem_type='device', order='A', copy=False, ensure_all_finite=True, ensure_non_negative=False, ensure_2d=True, ensure_min_samples=1, ensure_min_features=1, input_name=None, return_index=False) - Validate and coerce an array-like to a supported type.
-cuml.tsa.stationarity.deprecated_tsa_api(api_name)
-cuml.tsa.stationarity.get_handle(*, n_streams=0, device_ids=None) - Get a `pylibraft.common.Handle`.
-cuml.tsa.stationarity.kpss_test(y, d=0, D=0, s=0, pval_threshold=0.05) - kpss_test(y, int d=0, int D=0, int s=0, double pval_threshold=0.05)
-cuml.tsa.stationarity.mlfunc(func=None, *, model_arg=Ellipsis, array_arg=Ellipsis, convert_output=True, set_input_type=False, preserve_index=False, column_names=None) - A decorator for enabling common `cuml` machinery on a function/method.

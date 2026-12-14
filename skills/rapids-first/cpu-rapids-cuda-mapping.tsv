@@ -5,12 +5,13 @@ numpy.linalg	cupy.linalg	-	-
 numpy.random	cupy.random	-	-
 numpy.polynomial	cupy.polynomial	-	-
 numpy.testing	cupy.testing	-	-
-scipy	cupyx.scipy	-	partial GPU mirror: fft, fftpack, interpolate, linalg, ndimage, signal, sparse, spatial, special, stats. No cupyx counterpart for scipy.optimize, integrate, cluster, io, odr, constants; cupyx.scipy.stats and special cover only a subset
+scipy	cupyx.scipy	-	partial GPU mirror: fft, fftpack, interpolate, linalg, ndimage, signal, sparse, spatial, special, stats. No cupyx counterpart for scipy.optimize (only nnls, see scipy.optimize.nnls), integrate, cluster, io, odr, constants; cupyx.scipy.stats and special cover only a subset
 scipy.fft	cupyx.scipy.fft	-	-
 scipy.fftpack	cupyx.scipy.fftpack	-	legacy scipy.fftpack
 scipy.interpolate	cupyx.scipy.interpolate	-	-
 scipy.linalg	cupyx.scipy.linalg	-	-
 scipy.ndimage	cupyx.scipy.ndimage	-	-
+scipy.optimize.nnls	cuml.solvers.nnls	-	same call shape: nnls(A, b) returns (x, rnorm); batches several right-hand sides and column masks; min(m, n) is limited to a few thousand
 scipy.signal	cupyx.scipy.signal	-	includes scipy.signal.windows
 scipy.sparse	cupyx.scipy.sparse	-	csr/csc/coo/dia_matrix plus the SciPy-style csr/csc/coo/dia_array classes added in CuPy 14.2
 scipy.sparse.linalg	cupyx.scipy.sparse.linalg	-	cg, gmres, bicgstab, lsmr, eigsh, lobpcg, LinearOperator
@@ -31,8 +32,8 @@ sklearn.ensemble	cuml.ensemble	cuml.accel	accel proxies RandomForestClassifier/R
 sklearn.kernel_ridge	cuml.kernel_ridge	cuml.accel	KernelRidge
 sklearn.linear_model	cuml.linear_model	cuml.accel	accel proxies LinearRegression, LogisticRegression, Ridge, Lasso, ElasticNet; MBSGDClassifier/Regressor and Lars (also cuml.Lars) need an explicit import
 sklearn.manifold	cuml.manifold	cuml.accel	accel proxies TSNE and SpectralEmbedding; UMAP lives here too
-sklearn.neighbors	cuml.neighbors	cuml.accel	NearestNeighbors, KNeighborsClassifier, KNeighborsRegressor, KernelDensity
-sklearn.preprocessing	cuml.preprocessing	cuml.accel	accel proxies StandardScaler, MinMaxScaler, MaxAbsScaler, LabelEncoder, LabelBinarizer, OneHotEncoder, PolynomialFeatures, TargetEncoder; OrdinalEncoder, RobustScaler and the rest of cuml.preprocessing need an explicit import
+sklearn.neighbors	cuml.neighbors	cuml.accel	accel proxies NearestNeighbors, KNeighborsClassifier, KNeighborsRegressor, KernelDensity; LocalOutlierFactor needs an explicit cuml.neighbors import
+sklearn.preprocessing	cuml.preprocessing	cuml.accel	accel proxies StandardScaler, MinMaxScaler, MaxAbsScaler, LabelEncoder, LabelBinarizer, OneHotEncoder, OrdinalEncoder, PolynomialFeatures, TargetEncoder; RobustScaler and the rest of cuml.preprocessing need an explicit import
 sklearn.svm	cuml.svm	cuml.accel	SVC, SVR, LinearSVC, LinearSVR
 sklearn.feature_extraction	cuml.feature_extraction	-	explicit import; cuml.feature_extraction.text has CountVectorizer, HashingVectorizer, TfidfTransformer, TfidfVectorizer; the three vectorizers drop input, encoding, decode_error, strip_accents and token_pattern
 sklearn.impute	cuml.preprocessing	-	explicit import; SimpleImputer, MissingIndicator
@@ -44,7 +45,6 @@ sklearn.naive_bayes	cuml.naive_bayes	-	explicit import; Gaussian/Multinomial/Ber
 sklearn.random_projection	cuml.random_projection	-	explicit import; GaussianRandomProjection, SparseRandomProjection, johnson_lindenstrauss_min_dim
 umap	cuml.manifold.UMAP	cuml.accel	standalone umap-learn maps to cuML UMAP
 hdbscan	cuml.cluster.HDBSCAN	cuml.accel	accel patches the standalone hdbscan module when the user has installed it
-statsmodels.tsa	cuml.tsa	-	deprecated since 26.08 and scheduled for removal in 26.12 (constructors emit FutureWarning); cuml.tsa.ARIMA and cuml.tsa.ExponentialSmoothing (Holt-Winters), AutoARIMA as cuml.AutoARIMA; tell the user before using it in new code
 faiss	cuml.neighbors.NearestNeighbors	-	exact and IVF search via algorithm='brute'/'ivfflat'/'ivfpq' ('rbc' is limited to <=3 dims); this stack ships no graph index (CAGRA/HNSW)
 hnswlib	cuml.neighbors.NearestNeighbors	-	closest match is IVF search via algorithm='ivfflat'/'ivfpq'; HNSW itself is unavailable here
 annoy	cuml.neighbors.NearestNeighbors	-	closest match is IVF search via algorithm='ivfflat'/'ivfpq'
